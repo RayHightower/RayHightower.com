@@ -11,6 +11,16 @@ future: true # Let future blog posts be published
 
 # Build settings
 markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    default_lang: shell
+    css_class: highlight
+    span:
+      line_numbers: false
 
 # Do not publish repo/handoff notes as site pages
 exclude:
