@@ -11,29 +11,33 @@ published: true
 <iframe width="560" height="315" src="https://www.youtube.com/embed/BIzYBCQts-4?si=KAGpedjqfRinI7MV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-### Always Learning
+One powerful lesson I’ve learned since investing in real estate: The concept of asymmetric investments. Asymmetric investments are opportunities where the downside is limited while the upside is potentially huge.
 
-One of the biggest lessons I’ve learned since investing in real estate here is the concept of asymmetric investments. These are opportunities where the downside is limited while the upside is huge.
+The idea is summarized in the 1-minute video, above. 
 
-The idea is summarized in the 1-minute video, above. As many of you know, videos and blog posts are a few of the tools I use to immerse myself in powerful investing concepts. I’m grateful to the people in Arizona who have taught me about this approach. Special thanks to two of my mentors, [Hunter Thompson](https://www.linkedin.com/in/hunterlthompsonofficial/) and [Tyler Lyons](https://www.linkedin.com/in/tyler-lyons-realestate/), who even named their firm after the idea.
+### Gratitude
+
+As many of you know, videos and blog posts are a few of the tools I use to immerse myself in powerful investing concepts. I’m grateful to the people in Arizona who have taught me about this approach. Special thanks to two of my mentors, [Hunter Thompson](https://www.linkedin.com/in/hunterlthompsonofficial/) and [Tyler Lyons](https://www.linkedin.com/in/tyler-lyons-realestate/), who even named their firm after the idea.
 
 ### Asymmetric Investments, Defined
 
-An asymmetric investment has a floor under the loss and no real ceiling on the gain. You define and contain the risk up front. Then you leave the reward open.
+An asymmetric investment has a floor under the loss and no real ceiling on the gain. You define and contain the risk up front. When we fortify the downside, we position ourselves to ride the waves of the market even in the face of pain. And when the sun shines, we reap the rewards.
 
-Most investments are more balanced. What you can lose roughly matches what you can gain. Asymmetric ones tilt the outcomes in your favor. The idea is to capture more of the upside than the downside.
+Most investments are more balanced. What you can lose roughly matches what you can gain. Asymmetric ones tilt the outcomes in favor of the investor. The goals is to capture more of the upside than the downside.
 
 ### Applied to Multifamily
 
-In multifamily this shows up in practical ways. You buy at a basis that already limits downside, for example well below recent comps or replacement cost. You underwrite so the business plan still works if things move slower than expected. You structure the equity so investor capital has some protection (preferred returns or similar) while still sharing in the upside from NOI growth, a refinance, or sale. You focus on operational improvements you can control, like better management, modest renovations, and tighter expense control, instead of relying only on the market going up.
+In multifamily this shows up in practical ways. You buy at a basis that already limits downside, for example well below recent comps or replacement cost. Has the seller allowed vacancy to creep up? Figure out how to deal with it, even if you have to get third parties involved. You underwrite so the business plan still works if things move slower than expected. You structure the equity so investor capital has some protection (preferred returns or similar) while still sharing in the upside from NOI growth, a refinance, or sale. You focus on operational improvements you can control, like better management, modest renovations, and tighter expense control, instead of relying only on the market going up.
 
 The downside is largely defined by the equity you put in and the quality of the underwriting. The upside can come from higher rents, better occupancy, expense savings, or a stronger exit multiple. That is the asymmetry.
 
 ### How?
 
-The video description asks the right question: How does an investor structure deals this way?
+How do we structure deals to take advantage of asymmetry?
 
-It starts with discipline on the buy side. Look for situations where the purchase price already builds in a margin of safety. Then design the business plan around things the operating team can influence. Use leverage carefully so debt service stays manageable even in a slower market. Partnerships help. Working with operators who have already executed this kind of plan reduces execution risk.
+It starts with discipline on the buy side. If there's an issue with occupancy, stare that problem in the face and make sure you handle it.
+
+Look for situations where the purchase price already builds in a margin of safety. Then design the business plan around things the operating team can influence. Use leverage carefully so debt service stays manageable even in a slower market. Partnerships help. Working with operators who have already executed this kind of plan reduces execution risk.
 
 ### Asymmetry in Action
 
