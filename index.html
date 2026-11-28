@@ -60,7 +60,7 @@ title: Home
 <section class="home-tags">
   <div class="container">
     <h2>Tags</h2>
-    <ul class="tag-list">
+    <div class="tag-cloud">
     {% capture tags %}
       {% for tag in site.tags %}
         {{ tag[0] }}
@@ -70,11 +70,9 @@ title: Home
 
     {% for tag in sortedtags %}
       {% if tag != "" %}
-        <li>
-          <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-        </li>
+        <a class="tag-cloud-item" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
       {% endif %}
     {% endfor %}
-    </ul>
+    </div>
   </div>
 </section>
