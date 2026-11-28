@@ -1,8 +1,11 @@
 ---
-layout: nonav
-title: Blog Categories
+layout: page
+title: Tags
 ---
 
+<p>Browse posts by topic.</p>
+
+<ul class="tag-list">
 {% capture tags %}
   {% for tag in site.tags %}
     {{ tag[0] }}
@@ -11,10 +14,11 @@ title: Blog Categories
 {% assign sortedtags = tags | split:' ' | sort %}
 
 {% for tag in sortedtags %}
-  <h3 id="{{ tag | escape }}">{{ tag }}{{ tag.count }}</h3>
-  <ul>
-  {% for post in site.tags[tag] %}
-  <li><a class="tag-items" href="{{ post.url }}">{{ post.title }}</a></li>
-  {% endfor %}
-  </ul>
+  {% if tag != "" %}
+    <li>
+      <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+      <span class="tag-count">({{ site.tags[tag].size }})</span>
+    </li>
+  {% endif %}
 {% endfor %}
+</ul>

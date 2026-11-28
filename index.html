@@ -56,3 +56,25 @@ title: Home
     </div>
   </div>
 </section>
+
+<section class="home-tags">
+  <div class="container">
+    <h2>Tags</h2>
+    <ul class="tag-list">
+    {% capture tags %}
+      {% for tag in site.tags %}
+        {{ tag[0] }}
+      {% endfor %}
+    {% endcapture %}
+    {% assign sortedtags = tags | split:' ' | sort %}
+
+    {% for tag in sortedtags %}
+      {% if tag != "" %}
+        <li>
+          <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+        </li>
+      {% endif %}
+    {% endfor %}
+    </ul>
+  </div>
+</section>
