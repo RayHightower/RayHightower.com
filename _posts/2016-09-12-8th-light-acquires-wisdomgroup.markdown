@@ -3,7 +3,7 @@ layout: post
 title:  8th Light Acquires WisdomGroup
 date:   2016-09-12
 comments: true
-tags: 
+tags: [ Business, Investment ]
 published: true
 ---
 <img src="/images/8th-Light-200.png" width="200" align="right" style="margin-left:10px;" alt="8th Light Logo" title="8th Light Logo">

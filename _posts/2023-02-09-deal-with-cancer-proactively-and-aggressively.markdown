@@ -3,7 +3,7 @@ layout: post
 title: Deal With Cancer Proactively and Aggressively
 date: 2023-02-09
 comments: true
-tags: []
+tags: [ Faith, Health ]
 published: true
 ---
 <img src="/images/MRI_tumor.jpg" width="500" padding="10" alt="MRI Tumor - RayHightower.com" title="MRI Tumor - RayHightower.com" /> 
