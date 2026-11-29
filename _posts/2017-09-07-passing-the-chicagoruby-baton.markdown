@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  Passing the ChicagoRuby Baton
-date:   2017-09-07
+title: Passing the ChicagoRuby Baton
+date: 2017-09-07
 comments: true
-tags: [ ChicagoRuby, WindyCityRails, WindyCityDB, WindyCityThings ]
+tags:
+- ChicagoRuby
+- WindyCityRails
+- WindyCityThings
 published: true
 ---
-
 <img style="margin-left:20px" src="/images/chicagoruby_passing_baton.jpg" width="200" height="137" align="right" alt="Passing the ChicagoRuby Baton" title="Passing the ChicagoRuby Baton" />
 
 After ten years as lead organizer of ChicagoRuby, I have decided to step down. My [8th Light](/blog/2016/09/12/8th-light-acquires-wisdomgroup/) colleague, Nicole Carpenter, has accepted the leadership baton. Congratulations, Nicole!

@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "The Lambda Jam 2015 Experience"
-date: 2015-07-20 09:41:04 -0500
+title: The Lambda Jam 2015 Experience
+date: 2015-07-20 09:41:04.000000000 -05:00
 comments: true
-tags: [ Community, Functional_Programming ]
+tags:
+- Community
 ---
-
 <img style="margin-left:20px" src="/images/LambdaJam.png" alt="Lambda Jam 2015" align="right">
 
 Working in software development is like being the proverbial kid in candy store. Every new language is a shiny and delicious thing. [Lambda Jam](http://lambdajam.com) (which bounces between Chicago and Melbourne) is a traveling candy store. And, like the kid in the candy store, I am sometimes distracted by tangential temptation.

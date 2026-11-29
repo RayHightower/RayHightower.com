@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Firefox, 404, and lunr.js"
-date: 2016-01-18 09:03:11 -0500
+title: Firefox, 404, and lunr.js
+date: 2016-01-18 09:03:11.000000000 -05:00
 comments: true
-tags: [ Education, JavaScript, Jekyll ]
+tags:
+- Education
+- Jekyll
 published: true
 ---
 <img src="/images/firefox-logo.png" align="right" style="margin-left:1em;">

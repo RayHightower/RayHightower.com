@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  ABCs of Real Estate Investing by Ken McElroy
-date:   2026-07-11
+title: ABCs of Real Estate Investing by Ken McElroy
+date: 2026-07-11
 comments: true
-tags: [ Ken_McElroy, Investment ]
+tags:
+- Investment
 published: true
 ---
-
 <img src="/images/ABCs_of_Real_Estate_Investing_Ken_McElroy_RayHightower.com.jpg" align="right" width="250" padding="10" alt="ABCs of Real Estate Investing by Ken McElroy - RayHightower.com" title="ABCs of Real Estate Investing by Ken McElroy - RayHightower.com" /> 
 
 Ken McElroy is one of the most successful real estate investors in the history of the profession. Many of you will recognize Ken from his collaborations with Robert Kiyosaki, author of _[Rich Dad, Poor Dad](https://richdad.com/)_.

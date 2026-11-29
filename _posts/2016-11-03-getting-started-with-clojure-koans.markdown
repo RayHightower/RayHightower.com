@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  Getting Started With Clojure Koans
-date:   2016-11-03
+title: Getting Started With Clojure Koans
+date: 2016-11-03
 comments: true
-tags: [ Clojure, Software_Dev ]
+tags:
+- Software_Dev
 published: true
 ---
-
 <img src="/images/clojure-logo.png" width="200" align="right" style="margin-left:10px;" alt="Clojure" title="Clojure">
 
 Clojure is a dialect of the Lisp programming language that runs on the on the Java virtual machine (JVM).

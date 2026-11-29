@@ -1,13 +1,11 @@
 ---
 layout: post
-title:  Life Force by Tony Robbins
-date:   2025-06-18
+title: Life Force by Tony Robbins
+date: 2025-06-18
 comments: true
-tags: [ Health ]
+tags: []
 published: false
 ---
-
-
 <img src="/images/life_force_tony_robbins.jpg" align="right" width="250" padding="10" alt="Life Force by Tony Robbins" title="Life Force by Tony Robbins" /> 
 
 >Let your learning lead to action and you'll lead an extraordinary life.<br/>&nbsp;<br/>Let your learning lead to knowledge and you'll become a fool.<br/>&nbsp;<br/>-Jim Rohn

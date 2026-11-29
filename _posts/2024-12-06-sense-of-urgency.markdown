@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  Sense of Urgency
-date:   2024-12-06
+title: Sense of Urgency
+date: 2024-12-06
 comments: true
-tags: [ Business, Urgency ]
+tags:
+- Business
 published: true
 ---
-
 <div class="video-container"> 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FPMGx4RukZ4?si=-X6gMp5X1dOvbVar" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>

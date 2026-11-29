@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  Business is a Marathon
-date:   2026-11-23
+title: Business is a Marathon
+date: 2026-11-23
 comments: true
-tags: [ Business, Marathon ]
+tags:
+- Business
 published: true
 ---
-
 <div class="video-container">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/WTZQ1jnQcpY?si=aFv4GMxXbol3fYpK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>

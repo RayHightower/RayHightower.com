@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Great Fun and Great Danger
-date:   2023-07-09
+title: Great Fun and Great Danger
+date: 2023-07-09
 comments: true
-tags: [ Leadership, Scouting ]
+tags:
+- Leadership
 published: true
 ---
 <div class="video-container">

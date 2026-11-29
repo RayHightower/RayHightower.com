@@ -1,12 +1,11 @@
 ---
 layout: post
-title:  FIRST - Coming Soon to Amazon
-date:   2026-09-18
+title: FIRST - Coming Soon to Amazon
+date: 2026-09-18
 comments: true
-tags: [ Books, FIRST ]
+tags: []
 published: true
 ---
-
 <img src="/images/FIRST-Celebrate-Capitalism-and-Win-audible.jpg" align="right" width="200" padding="10" alt="FIRST: Celebrate Capitalism & Win - RayHightower.com" title="FIRST: Celebrate Capitalism & Win - RayHightower.com" /> 
 
 [ <i>Update (10/3/2026)</i>: [FIRST: Celebrate Capitalism & Win](https://www.amazon.com/FIRST-Celebrate-Capitalism-Raymond-Hightower/dp/B0HLMCG4DP) is now available for sale on Amazon. ]

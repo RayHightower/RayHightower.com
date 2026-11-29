@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Sidecar&colon; iPad as a Second Display
-date:   2019-10-21
+title: Sidecar&colon; iPad as a Second Display
+date: 2019-10-21
 comments: true
-tags: [ macOS, iPadOS ]
+tags:
+- macOS
 published: true
 ---
 <img src="/images/sidecar_macbook_ipad_rayhightower_bridgetown_partners.jpg" alt="Sidecar: iPad as a Second Display. Zero to One. Bridgetown Partners." title="Sidecar: iPad as a Second Display. Zero to One. Bridgetown Partners.">

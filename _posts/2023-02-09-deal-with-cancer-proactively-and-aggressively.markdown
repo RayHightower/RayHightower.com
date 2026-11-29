@@ -1,12 +1,11 @@
 ---
 layout: post
-title:  Deal With Cancer Proactively and Aggressively
-date:   2023-02-09
+title: Deal With Cancer Proactively and Aggressively
+date: 2023-02-09
 comments: true
-tags: [ Health ]
+tags: []
 published: true
 ---
-
 <img src="/images/MRI_tumor.jpg" width="500" padding="10" alt="MRI Tumor - RayHightower.com" title="MRI Tumor - RayHightower.com" /> 
 
 Few things are scarier than cancer. When one adds the element of uncertainty, as in "that tumor might be cancerous, we're not 100% sure", the emotion of fear is amplified. Let me explain.

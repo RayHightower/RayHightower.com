@@ -1,12 +1,11 @@
 ---
 layout: post
-title:  Pine64 Quick Start Guide (with Gotchas)
-date:   2016-04-04
+title: Pine64 Quick Start Guide (with Gotchas)
+date: 2016-04-04
 comments: true
-tags: [ Pine64 ]
+tags: []
 published: true
 ---
-
 <img src="/images/pine64-desktop.png" align="center" alt="Pine64 desktop with WindyCityThings in the browser" title="Pine64 desktop with WindyCityThings in the browser">
 
 The [Pine64](http://pine64.org) is a single board computer with four 64-bit cores. The device runs Linux, and prices start at US$15.00. The company raised $1.7 million in their Jan 2016 Kickstarter campaign.

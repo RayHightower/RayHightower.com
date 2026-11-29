@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  Extreme Ownership - Lead and Win
-date:   2024-04-10
+title: Extreme Ownership - Lead and Win
+date: 2024-04-10
 comments: true
-tags: [ Business, Martial_Arts ]
+tags:
+- Business
 published: true
 ---
-
 <img src="/images/Extreme_Ownership_Jocko_Willink_Leif_Babin.jpg" align="right" width="150" padding="10" alt="Extreme Ownership by Jocko Willink and Leif Babin" title="Extreme Ownership by Jocko Willink and Leif Babin" /> 
 
 ### Extreme Ownership Defined

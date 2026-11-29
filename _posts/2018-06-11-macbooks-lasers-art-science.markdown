@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  MacBooks, Lasers, Art, & Science
-date:   2018-06-11
+title: MacBooks, Lasers, Art, & Science
+date: 2018-06-11
 comments: true
-tags: [ Apple, Art, macOS ]
+tags:
+- Apple
+- macOS
 published: true
 ---
-
 <img src="/images/macbook_engraving_symbol_meaning.jpg" width="700" align="center" alt="MacBook laser engraving - meaning of symbols" title="MacBook laser engraving - meaning of symbols" />
 
 Nerdy tattoos. That's how one person described the laser-engraved symbols on my MacBook. Stickers are fine, but sometimes you want to try something new. Besides, lasers are cool!

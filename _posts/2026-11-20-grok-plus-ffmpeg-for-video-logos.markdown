@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  Grok Plus FFmpeg for Video Logos
-date:   2026-11-20
+title: Grok Plus FFmpeg for Video Logos
+date: 2026-11-20
 comments: true
-tags: [ AI, Grok, video ]
+tags:
+- AI
+- Grok
 published: true
 ---
-
 <img src="/images/grok_plus_ffmpeg.png" align="right" width="200" padding="10" alt="Grok Plus FFmpeg - RayHightower.com" title="Grok Plus FFmpeg - RayHightower.com" /> 
 
 Consistent branding matters. Every video published by [ROIClear](https://ROIClear.com) must include the company logo before we publish it. 
