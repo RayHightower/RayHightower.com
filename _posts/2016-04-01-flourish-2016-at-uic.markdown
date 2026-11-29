@@ -3,7 +3,7 @@ layout: post
 title:  Flourish! 2016 at UIC
 date:   2016-04-01
 comments: true
-tags: [ Communnity ]
+tags: [ Community ]
 published: true
 ---
  
