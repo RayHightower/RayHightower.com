@@ -1,3 +1,10 @@
+Here is the complete `public/css/app.css` as it should be. It includes:
+
+- Rectangular brick tags (dark gray by default, green on hover)
+- Responsive header rules with the hamburger appearing at 900 px
+- All other existing styles
+
+```css
 /* Modern sticky header + full-width hero + clean sections + hamburger + Speaking page + Search + Featured Video + Blog Cards */
 
 @import url('https://fonts.googleapis.com/css?family=Arvo:700');
@@ -651,6 +658,224 @@ article img.align-left {
   margin-top: 1.6rem;
 }
 
+@media (max-width: 700px) {
+  .featured-book {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .featured-book-cover {
+    width: 200px;
+  }
+}
+
+/* ===== RESPONSIVE VIDEO ===== */
+.post iframe,
+.page iframe,
+article iframe,
+.content iframe {
+  max-width: 100%;
+}
+
+.post iframe[src*="youtube"],
+.page iframe[src*="youtube"],
+article iframe[src*="youtube"],
+.content iframe[src*="youtube"] {
+  aspect-ratio: 16 / 9;
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 1.5rem 0;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 920px;
+  margin: 0 auto 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-caption {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+.pagination {
+  max-width: 780px;
+  margin: 3rem auto 0;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1.8rem 1rem;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-socmed {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+.footer-socmed a,
+.footer-socmed a i,
+.site-footer a,
+.site-footer i {
+  color: #ffffff !important;
+  margin: 0 0.4rem;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+
+.footer-socmed a:hover,
+.footer-socmed a:hover i {
+  opacity: 1;
+  color: #ffffff !important;
+}
+
+.events-footer,
+.sidebar-events,
+.sidebar-socmed,
+.sidebar-bottom {
+  display: none !important;
+}
+
+/* ===== SPEAKING PAGE ===== */
+.speaking-intro {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+.speaking-intro-photo {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.speaking-intro-text {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.talk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.talk-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.8rem;
+}
+
+.talk-card h3 {
+  margin-top: 0;
+  color: #0f766e;
+}
+
+.appearance-list {
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.past-events {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.cta-section {
+  text-align: center;
+  background: #0f766e;
+  color: white;
+}
+
+.cta-section h2 {
+  color: white;
+}
+
+.cta-section .btn-primary {
+  background: white;
+  color: #0f766e;
+}
+
+.cta-section .btn-primary:hover {
+  background: #f0fdfa;
+}
+
+/* ===== SEARCH PAGE ===== */
+#search_box {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.9rem 1.2rem;
+  font-size: 1.15rem;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: #fff;
+  color: #111;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#search_box:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.2);
+}
+
+#site_search input[type="submit"] {
+  margin-top: 1rem;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  background: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+#site_search input[type="submit"]:hover {
+  background: #0d5f58;
+}
+
 /* ===== TAG CLOUD (homepage) ===== */
 .home-tags {
   padding: 3rem 1.25rem;
@@ -716,54 +941,176 @@ article img.align-left {
   font-weight: 600;
 }
 
-/* ===== SITE FOOTER ===== */
-html, body {
-  height: 100%;
+/* ===== NARROW DESKTOP / TABLET: keep text nav, shrink logo ===== */
+@media (max-width: 1100px) {
+  .header-inner {
+    min-height: 88px;
+    padding: 0 1rem;
+    gap: 0.5rem;
+  }
+
+  .site-logo {
+    height: 42px;
+    max-height: 42px;
+    max-width: 200px;
+  }
+
+  .main-nav > a,
+  .nav-more-toggle {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.95rem;
+  }
+
+  .speaking-intro {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .speaking-intro-photo {
+    width: 160px;
+  }
+
+  .video-wrapper {
+    max-width: 100%;
+  }
 }
 
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+/* ===== PHONE / SMALL TABLET: hamburger ===== */
+@media (max-width: 900px) {
+  .header-inner {
+    min-height: 72px;
+  }
+
+  .site-logo {
+    height: 36px;
+    max-height: 36px;
+    max-width: 220px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: #000;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 0;
+    border-top: 1px solid #333;
+    z-index: 999;
+  }
+
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .main-nav > a,
+  .nav-more-menu a {
+    padding: 1rem;
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid #222;
+    border-radius: 0;
+  }
+
+  .main-nav > a:hover,
+  .nav-more-menu a:hover,
+  .nav-more-menu a:focus {
+    background: #1a7a4c;
+    color: #ffffff;
+  }
+
+  .nav-more {
+    width: 100%;
+  }
+
+  .nav-more-toggle {
+    display: none;
+  }
+
+  .nav-more-menu {
+    display: block;
+    position: static;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+  }
 }
 
-.site-footer {
-  background: #000;
-  color: #fff;
-  text-align: center;
-  padding: 2.5rem 1rem 2rem;
-  margin-top: auto;
-}
+@media (max-width: 600px) {
+  .hero {
+    min-height: 70vh;
+  }
 
-.footer-socmed {
-  display: flex;
-  justify-content: center;
-  gap: 1.4rem;
-  margin-bottom: 1rem;
-}
+  .content,
+  .post,
+  .page,
+  article {
+    padding: 1.8rem 1.1rem;
+  }
 
-.footer-socmed a {
-  color: #fff;
-  font-size: 1.6rem;
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
+  .post img[align="right"],
+  .post img[align="left"],
+  .page img[align="right"],
+  .page img[align="left"],
+  article img[align="right"],
+  article img[align="left"],
+  .content img[align="right"],
+  .content img[align="left"],
+  .post img.align-right,
+  .post img.align-left,
+  .page img.align-right,
+  .page img.align-left,
+  article img.align-right,
+  article img.align-left {
+    float: none;
+    display: block;
+    margin: 0 auto 1.25rem;
+  }
 
-.footer-socmed a:hover {
-  color: #1a7a4c;
-}
+  .home-book-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.25rem;
+  }
 
-.site-footer p {
-  margin: 0;
-  font-size: 0.95rem;
-  color: #fff;
-}
+  .home-book-cover {
+    width: 180px;
+  }
 
-.site-footer p a {
-  color: #fff;
-  text-decoration: none;
-}
+  .project-logos .logo-item img {
+    max-height: 42px !important;
+  }
 
-.site-footer p a:hover {
-  color: #1a7a4c;
+  .btn {
+    min-width: 200px;
+  }
+
+  .hero-ctas .btn {
+    min-width: 140px;
+  }
+
+  .btn-investor-portal {
+    height: 40px;
+    padding: 0 1.4rem;
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  #search_box {
+    font-size: 1.2rem;
+    padding: 1rem;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
 }
