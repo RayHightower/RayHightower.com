@@ -3,7 +3,7 @@ layout: post
 title:  Business is a Marathon
 date:   2026-11-23
 comments: true
-tags: 
+tags: [ Business, Marathon ]
 published: true
 ---
 

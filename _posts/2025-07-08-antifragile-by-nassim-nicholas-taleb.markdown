@@ -3,7 +3,7 @@ layout: post
 title:  Antifragile Systems
 date:   2025-06-08
 comments: true
-tags: 
+tags: [ Business ]
 published: false
 ---
 

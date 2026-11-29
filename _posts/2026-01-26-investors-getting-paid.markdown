@@ -4,7 +4,7 @@ title:  Investors Getting Paid
 date:   2026-01-26
 image: /images/garden_style_arizona.jpg
 comments: true
-tags: 
+tags: [ Investment ] 
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Capitalism vs Housing Crisis
 date:   2025-03-14
 comments: true
-tags: 
+tags: [ Business, Capitalism, Investment ]
 published: true
 ---
  

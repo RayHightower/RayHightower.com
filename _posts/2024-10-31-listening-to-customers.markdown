@@ -3,7 +3,7 @@ layout: post
 title:  Listening to Customers
 date:   2024-10-31
 comments: true
-tags: 
+tags: [ Business, Real_Estate ]
 published: true
 ---
 

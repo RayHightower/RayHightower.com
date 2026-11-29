@@ -3,7 +3,7 @@ layout: post
 title:  SpaceX Inspiration & Excellence
 date:   2025-03-03
 comments: true
-tags: 
+tags: [ SpaceX ]
 published: true
 ---
 <div class="video-container">

@@ -3,7 +3,7 @@ layout: post
 title:  Achieving More Through Partnerships
 date:   2024-09-30
 comments: true
-tags: 
+tags: [ Business, Partnership ]
 published: true
 ---
 

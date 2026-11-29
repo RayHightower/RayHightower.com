@@ -3,7 +3,7 @@ layout: post
 title:  Gratitude, Partnership, & Achievement
 date:   2024-12-02
 comments: true
-tags: 
+tags: [ Business, Gratitude ]
 published: true
 ---
 

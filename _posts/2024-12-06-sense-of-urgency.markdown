@@ -3,7 +3,7 @@ layout: post
 title:  Sense of Urgency
 date:   2024-12-06
 comments: true
-tags: 
+tags: [ Business, Urgency ]
 published: true
 ---
 

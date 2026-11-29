@@ -3,7 +3,7 @@ layout: post
 title:  ABCs of Real Estate Investing by Ken McElroy
 date:   2026-07-11
 comments: true
-tags: 
+tags: [ Ken_McElroy, Investment ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  FIRST - Coming Soon to Amazon
 date:   2026-09-18
 comments: true
-tags: 
+tags: [ Books, FIRST ]
 published: true
 ---
 

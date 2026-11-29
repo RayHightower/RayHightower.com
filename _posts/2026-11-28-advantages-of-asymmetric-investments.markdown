@@ -3,7 +3,7 @@ layout: post
 title:  Advantages of Asymmetric Investments
 date:   2026-12-01
 comments: true
-tags: 
+tags: [ Business, Investments ]
 published: true
 ---
 

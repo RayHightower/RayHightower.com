@@ -3,7 +3,7 @@ layout: post
 title:  Matching Capital With Opportunities
 date:   2024-11-05
 comments: true
-tags: 
+tags: [ Business, Capitalism ]
 published: true
 ---
 <div class="video-container"> 
