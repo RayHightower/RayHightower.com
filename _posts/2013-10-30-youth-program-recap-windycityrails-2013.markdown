@@ -3,7 +3,7 @@ layout: post
 title: "Youth Program Recap"
 date: 2013-10-30 17:22
 comments: true
-tags: [Arduino, Education, Rails, Ruby]
+tags: [ Education, IoT, Rails, Ruby]
 ---
 {% include image.html img="/images/arduino-youth-program.png" title="Arduino" caption="Arduino" %} 
 
