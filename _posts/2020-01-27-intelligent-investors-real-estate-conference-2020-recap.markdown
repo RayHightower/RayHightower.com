@@ -3,7 +3,7 @@ layout: post
 title:  IIREC 2020 - Recap
 date:   2020-01-27
 comments: true
-tags: [ Business, Data ]
+tags: [ Business, Investment ]
 published: true
 ---
  

@@ -3,7 +3,7 @@ layout: post
 title:  Process + EOS&#58; The ROIClear Way
 date:   2022-02-15
 comments: true
-tags: 
+tags: [ Business, Leadership, Traction ]
 published: true
 ---
 

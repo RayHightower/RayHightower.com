@@ -3,7 +3,7 @@ layout: post
 title:  Opportunity&colon; Community Manager at Bridgetown Partners
 date:   2020-02-03
 comments: true
-tags: 
+tags: [ Leadersahip ]
 published: true
 ---
 <img style="margin-right:20px" src="/images/community.svg" align="right" width="150" alt="Community Manager at Bridgetown Partners, LLC" title="Community Manager at Bridgetown Partners, LLC" />

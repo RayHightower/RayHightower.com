@@ -3,7 +3,7 @@ layout: post
 title:  Passing the ChicagoRuby Baton
 date:   2017-09-07
 comments: true
-tags: [ Community ]
+tags: [ ChicagoRuby, WindyCityRails, WindyCityDB, WindyCityThings ]
 published: true
 ---
 

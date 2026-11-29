@@ -3,7 +3,7 @@ layout: post
 title:  Ikigai and the High Performance Playbook
 date:   2022-06-30
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 

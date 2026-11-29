@@ -3,7 +3,7 @@ layout: post
 title:  WindyCityThings 2016&#58; Wow!
 date:   2016-07-07
 comments: true
-tags: [ Community, IoT ]
+tags: [ WindyCityThings, IoT ]
 published: true
 ---
 

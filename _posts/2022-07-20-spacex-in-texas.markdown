@@ -3,7 +3,7 @@ layout: post
 title:  SpaceX in Texas
 date:   2022-07-20
 comments: true
-tags: 
+tags: [ SpaceX ]
 published: true
 ---
 <img src="/images/SpaceX_LaunchPad_RayHightower_20220720.jpg" align="center" width="500" padding="20" alt="SpaceX in Texasx with Ray Hightower" title="SpaceX in Texasx with Ray Hightower" />

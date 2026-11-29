@@ -3,7 +3,7 @@ layout: post
 title:  Pine64 Quick Start Guide (with Gotchas)
 date:   2016-04-04
 comments: true
-tags: 
+tags: [ Pine64 ]
 published: true
 ---
 

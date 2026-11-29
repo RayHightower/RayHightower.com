@@ -3,7 +3,7 @@ layout: post
 title:  Web + IoT for Entrepreneurs
 date:   2016-07-13
 comments: true
-tags: [ Community ]
+tags: [ WindyCityThings ]
 published: true
 ---
 

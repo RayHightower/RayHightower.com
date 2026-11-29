@@ -3,7 +3,7 @@ layout: post
 title:  Thank You, ThoughtWorks!
 date:   2017-09-19
 comments: true
-tags: [ Community ]
+tags: [ ChicagoRuby, WindyCityRails ]
 published: true
 ---
 

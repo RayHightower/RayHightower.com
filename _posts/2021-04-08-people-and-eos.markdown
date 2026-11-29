@@ -3,7 +3,7 @@ layout: post
 title:  People + EOS
 date:   2021-04-08
 comments: true
-tags: 
+tags: [ Business, Leadership, Traction ]
 published: true
 ---
  

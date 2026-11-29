@@ -3,7 +3,7 @@ layout: post
 title:  Leaders Manage Risks
 date:   2022-06-27
 comments: true
-tags: 
+tags: [ Investment, Leadership ]
 published: true
 ---
 <img src="/images/car_pot_holes.jpg" align="center" width="600" padding="10" alt="Navigating Around PotHoles" title="Navigating Around Potholes" />

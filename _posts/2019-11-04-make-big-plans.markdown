@@ -3,7 +3,7 @@ layout: post
 title:  Make Big Plans
 date:   2019-11-04
 comments: true
-tags: [Business]
+tags: [ Business ]
 published: true
 ---
 

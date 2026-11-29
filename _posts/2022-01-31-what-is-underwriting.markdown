@@ -3,7 +3,7 @@ layout: post
 title:  What is Underwriting?
 date:   2022-01-31
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  MacBooks, Lasers, Art, & Science
 date:   2018-06-11
 comments: true
-tags: [ Apple, Art ]
+tags: [ Apple, Art, macOS ]
 published: true
 ---
 

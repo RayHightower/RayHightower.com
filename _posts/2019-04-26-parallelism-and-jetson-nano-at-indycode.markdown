@@ -3,7 +3,7 @@ layout: post
 title:  Parallelism, Raspberry Pi, and Jetson Nano at IndyCode()
 date:   2019-04-26
 comments: true
-tags: [ Jetson Nano, Raspberry Pi ]
+tags: [ GPU, Jetson_Nano, Raspberry_Pi ]
 published: true
 ---
 

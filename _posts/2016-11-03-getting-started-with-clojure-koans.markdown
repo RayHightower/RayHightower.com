@@ -3,7 +3,7 @@ layout: post
 title:  Getting Started With Clojure Koans
 date:   2016-11-03
 comments: true
-tags: [ Clojure, Education ]
+tags: [ Clojure, Software_Dev ]
 published: true
 ---
 
