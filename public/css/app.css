@@ -915,3 +915,17 @@ article img.align-left {
 .site-footer p a:hover {
   color: #1a7a4c;
 }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-footer {
+  margin-top: auto;
+}
