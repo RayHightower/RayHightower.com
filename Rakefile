@@ -41,10 +41,23 @@ EOF
   end
 end
 
-desc "Build site and refresh committed tag pages"
+desc "Build site, refresh committed tag pages, and show count comparison"
 task :build do
+  puts "Building site..."
   sh "bundle exec jekyll build"
+
+  puts "Refreshing tags/ folder..."
   FileUtils.rm_rf("tags")
   FileUtils.cp_r("_site/tags", "tags")
-  puts "Tag pages updated in tags/"
+
+  puts "\nCount comparison (front-matter vs generated pages):"
+  %w[Business Community Education Leadership Ruby IoT Real_Estate].each do |tag|
+    front_matter_count = `grep -l "#{tag}" _posts/* 2>/dev/null | wc -l`.strip.to_i
+    page_path = "tags/#{tag.downcase.gsub('_', '-')}/index.html"
+    page_count = File.exist?(page_path) ? `grep -c "<li>" #{page_path} 2>/dev/null`.strip.to_i : 0
+    status = front_matter_count == page_count ? "OK" : "MISMATCH"
+    puts "  #{tag.ljust(14)}  front-matter: #{front_matter_count.to_s.rjust(3)}  page: #{page_count.to_s.rjust(3)}  #{status}"
+  end
+
+  puts "\nTag pages updated in tags/"
 end
