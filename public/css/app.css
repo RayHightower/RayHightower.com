@@ -864,3 +864,12 @@ article img.align-left {
   color: #fff;
   text-decoration: none;
 }
+
+.home-tags-intro {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 1.75rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #334155;
+}
