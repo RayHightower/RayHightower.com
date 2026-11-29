@@ -3,7 +3,7 @@ layout: post
 title:  Elon Musk and the Algorithm
 date:   2023-09-28
 comments: true
-tags: 
+tags: [ SpaceX, Tesla ]
 published: true
 ---
 

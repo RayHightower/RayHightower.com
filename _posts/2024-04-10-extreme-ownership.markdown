@@ -3,7 +3,7 @@ layout: post
 title:  Extreme Ownership - Lead and Win
 date:   2024-04-10
 comments: true
-tags: 
+tags: [ Business, Martial_Arts ]
 published: true
 ---
 

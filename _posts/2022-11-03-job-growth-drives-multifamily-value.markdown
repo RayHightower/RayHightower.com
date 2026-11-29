@@ -3,7 +3,7 @@ layout: post
 title:  Job Growth Drives Multifamily Value
 date:   2022-11-03
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

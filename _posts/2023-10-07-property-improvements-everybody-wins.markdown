@@ -3,7 +3,7 @@ layout: post
 title:  Property Improvements - Everybody Wins
 date:   2023-10-07
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 <div class="video-container">

@@ -3,7 +3,7 @@ layout: post
 title:  Roof Inspections and Human Nature
 date:   2024-01-29
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Saying Yes
 date:   2023-10-31
 comments: true
-tags: 
+tags: [ Business, Leadership ]
 published: true
 ---
 

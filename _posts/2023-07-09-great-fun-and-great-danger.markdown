@@ -3,7 +3,7 @@ layout: post
 title:  Great Fun and Great Danger
 date:   2023-07-09
 comments: true
-tags: 
+tags: [ Leadership, Scouting ]
 published: true
 ---
 <div class="video-container">

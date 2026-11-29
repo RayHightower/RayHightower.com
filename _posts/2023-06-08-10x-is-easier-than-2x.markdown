@@ -3,7 +3,7 @@ layout: post
 title:  10x Is Easier Than 2x
 date:   2023-06-08
 comments: true
-tags: 
+tags: [ Business, Leadership ]
 published: true
 ---
 

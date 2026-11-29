@@ -3,7 +3,7 @@ layout: post
 title:  Keeping Our Heads
 date:   2022-12-28
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 

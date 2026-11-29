@@ -3,7 +3,7 @@ layout: post
 title:  The Power of Partnership
 date:   2023-01-24
 comments: true
-tags: 
+tags: [ Leadership, Real_Estate ]
 published: true
 ---
 

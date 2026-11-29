@@ -3,7 +3,7 @@ layout: post
 title:  Why Ask Why?
 date:   2023-08-31
 comments: true
-tags: 
+tags: [ Business, Leadership ]
 published: true
 ---
 <div class="video-container">

@@ -3,7 +3,7 @@ layout: post
 title:  Mindful Landlord
 date:   2023-05-11
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

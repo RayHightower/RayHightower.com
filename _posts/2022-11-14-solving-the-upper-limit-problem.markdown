@@ -3,7 +3,7 @@ layout: post
 title:  Solving the Upper Limit Problem
 date:   2022-11-14
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 What is stopping you from operating in your Zone of Genius? In his book _The Big Leap_, author Gay Hendricks identifies "The Upper Limit Problem" as the one obstacle blocking a person from achieving greatness. Hendricks divides human performance into four zones: Genius, Excellence, Competence, and Incompetence. His book inspired me to create this graphic: 

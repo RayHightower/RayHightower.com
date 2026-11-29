@@ -3,7 +3,7 @@ layout: post
 title:  Prepare for Rain
 date:   2024-02-13
 comments: true
-tags: 
+tags: [ Faith ]
 published: true
 ---
 

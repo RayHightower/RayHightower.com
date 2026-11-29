@@ -3,7 +3,7 @@ layout: post
 title:  Do It Now
 date:   2023-07-06
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 

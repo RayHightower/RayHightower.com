@@ -3,7 +3,7 @@ layout: post
 title:  Forming, Storming, Norming, Performing
 date:   2023-11-08
 comments: true
-tags: 
+tags: [ Business, Leadership ]
 published: true
 ---
 
