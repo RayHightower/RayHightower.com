@@ -2,7 +2,8 @@ require ::File.expand_path('../config/environment', __FILE__)
 require 'rake'
 require 'active_support'
 require 'active_support/core_ext'
- 
+require 'fileutils'
+
 namespace :gen do
   desc "Create an empty post in /_posts, e.g., rake gen:post T='This is a Sample Title'"
   task :post do
@@ -38,4 +39,12 @@ Content for #{post_title} goes here.
 EOF
     end
   end
+end
+
+desc "Build site and refresh committed tag pages"
+task :build do
+  sh "bundle exec jekyll build"
+  FileUtils.rm_rf("tags")
+  FileUtils.cp_r("_site/tags", "tags")
+  puts "Tag pages updated in tags/"
 end
