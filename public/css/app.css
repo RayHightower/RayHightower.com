@@ -1,10 +1,3 @@
-Here is the complete `public/css/app.css` as it should be. It includes:
-
-- Rectangular brick tags (dark gray by default, green on hover)
-- Responsive header rules with the hamburger appearing at 900 px
-- All other existing styles
-
-```css
 /* Modern sticky header + full-width hero + clean sections + hamburger + Speaking page + Search + Featured Video + Blog Cards */
 
 @import url('https://fonts.googleapis.com/css?family=Arvo:700');
