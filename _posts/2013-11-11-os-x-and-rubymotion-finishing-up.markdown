@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "OS X and RubyMotion, Finishing Up"
+title: OS X and RubyMotion, Finishing Up
 date: 2013-11-11 19:03
 comments: true
-tags: [ OS_X, RubyMotion ]
+tags:
+- macOS
+- RubyMotion
 ---
 {% include image.html img="/images/show-package-contents.png" caption="" %} 
 
