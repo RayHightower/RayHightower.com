@@ -1107,3 +1107,35 @@ article iframe[src*="youtube"],
     grid-template-columns: 1fr;
   }
 }
+
+.post-tags {
+  margin: 0.6rem 0 1.4rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.post-tags-label {
+  color: #64748b;
+  margin-right: 0.4rem;
+  font-weight: 500;
+}
+
+.post-tag {
+  display: inline-block;
+  background: #4a4a4a;
+  color: #ffffff;
+  padding: 0.2rem 0.55rem;
+  margin: 0 0.25rem 0.25rem 0;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  border: 1px solid #5a5a5a;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.post-tag:hover {
+  background: #1a7a4c;
+  border-color: #14603c;
+  color: #ffffff;
+  text-decoration: none;
+}
