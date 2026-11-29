@@ -3,7 +3,7 @@ layout: post
 title:  MedCity INVEST 2017
 date:   2017-05-22
 comments: true
-tags: [ Business ]
+tags: [ Business, Health ]
 published: true
 ---
 <img style="margin-left:20px" src="/images/medcity_invest.jpg" width="220" align="right">
