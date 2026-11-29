@@ -873,3 +873,45 @@ article img.align-left {
   line-height: 1.55;
   color: #334155;
 }
+
+/* ===== SITE FOOTER ===== */
+.site-footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem 2rem;
+  margin-top: 0;
+}
+
+.footer-socmed {
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.footer-socmed a {
+  color: #fff;
+  font-size: 1.6rem;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-socmed a:hover {
+  color: #1a7a4c;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.site-footer p a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-footer p a:hover {
+  color: #1a7a4c;
+}
