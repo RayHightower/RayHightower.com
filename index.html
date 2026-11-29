@@ -71,7 +71,15 @@ title: Home
 
     {% for tag in sortedtags %}
       {% if tag != "" %}
-        <a class="tag-cloud-item" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+        {% assign count = site.tags[tag].size %}
+        {% if count >= 5 %}
+          {% assign size_class = "tag-size-lg" %}
+        {% elsif count >= 2 %}
+          {% assign size_class = "tag-size-md" %}
+        {% else %}
+          {% assign size_class = "tag-size-sm" %}
+        {% endif %}
+        <a class="tag-cloud-item {{ size_class }}" href="/tags/{{ tag | slugify }}/">{{ tag }} ({{ count }})</a>
       {% endif %}
     {% endfor %}
     </div>
