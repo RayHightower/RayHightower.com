@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Tags
+title: Blog Categories
 ---
 
-<p>Browse posts by topic.</p>
+<p>Feel free to choose a category that interests you.</p>
 
-<ul class="tag-list">
+<div class="tag-cloud">
 {% capture tags %}
   {% for tag in site.tags %}
     {{ tag[0] }}
@@ -15,10 +15,7 @@ title: Tags
 
 {% for tag in sortedtags %}
   {% if tag != "" %}
-    <li>
-      <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-      <span class="tag-count">({{ site.tags[tag].size }})</span>
-    </li>
+    <a class="tag-cloud-item" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
   {% endif %}
 {% endfor %}
-</ul>
+</div>
