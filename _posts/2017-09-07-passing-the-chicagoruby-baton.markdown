@@ -5,8 +5,8 @@ date: 2017-09-07
 comments: true
 tags:
 - ChicagoRuby
+- IoT
 - WindyCityRails
-- WindyCityThings
 published: true
 ---
 <img style="margin-left:20px" src="/images/chicagoruby_passing_baton.jpg" width="200" height="137" align="right" alt="Passing the ChicagoRuby Baton" title="Passing the ChicagoRuby Baton" />
