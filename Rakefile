@@ -3,6 +3,7 @@ require 'rake'
 require 'active_support'
 require 'active_support/core_ext'
 require 'fileutils'
+require 'yaml'
 
 namespace :gen do
   desc "Create an empty post in /_posts, e.g., rake gen:post T='This is a Sample Title'"
@@ -41,7 +42,7 @@ EOF
   end
 end
 
-desc "Build site, refresh committed tag pages, and show count comparison"
+desc "Build site, refresh committed tag pages, and show accurate count comparison"
 task :build do
   puts "Building site..."
   sh "bundle exec jekyll build"
@@ -50,13 +51,25 @@ task :build do
   FileUtils.rm_rf("tags")
   FileUtils.cp_r("_site/tags", "tags")
 
-  puts "\nCount comparison (front-matter vs generated pages):"
+  puts "\nCount comparison (YAML front-matter vs generated pages):"
+
+  # Build accurate counts from YAML front-matter (published posts only)
+  tag_counts = Hash.new(0)
+  Dir.glob('_posts/**/*.{markdown,md}').each do |path|
+    content = File.read(path)
+    next unless content =~ /\A---\s*\n(.*?)\n---\s*\n/m
+    fm = YAML.load($1) || {}
+    next if fm['published'] == false
+    Array(fm['tags']).each { |t| tag_counts[t.to_s] += 1 }
+  end
+
   %w[Business Community Education Leadership Ruby IoT Real_Estate].each do |tag|
-    front_matter_count = `grep -l "#{tag}" _posts/* 2>/dev/null | wc -l`.strip.to_i
-    page_path = "tags/#{tag.downcase.gsub('_', '-')}/index.html"
+    yaml_count = tag_counts[tag] || 0
+    slug = tag.downcase.gsub('_', '-')
+    page_path = "tags/#{slug}/index.html"
     page_count = File.exist?(page_path) ? `grep -c "<li>" #{page_path} 2>/dev/null`.strip.to_i : 0
-    status = front_matter_count == page_count ? "OK" : "MISMATCH"
-    puts "  #{tag.ljust(14)}  front-matter: #{front_matter_count.to_s.rjust(3)}  page: #{page_count.to_s.rjust(3)}  #{status}"
+    status = yaml_count == page_count ? "OK" : "MISMATCH"
+    puts "  #{tag.ljust(14)}  YAML: #{yaml_count.to_s.rjust(3)}  page: #{page_count.to_s.rjust(3)}  #{status}"
   end
 
   puts "\nTag pages updated in tags/"
