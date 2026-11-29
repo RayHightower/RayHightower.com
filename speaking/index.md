@@ -94,7 +94,7 @@ footer: true
   <div class="container">
     <h2>Past Events Include</h2>
     <p class="past-events">
-      Business of Software (Boston, MA) • RubyConf Kenya (Ongata Rongai, Kenya) • ConFoo (Montreal & Vancouver, Canada) • Ancient City Ruby (St. Augustine, FL) • in5 Innovation Centre (Dubai, UAE) • Rubyfuza (Cape Town, South Africa) • Flourish! (Chicago, IL) • LinuxBarbados (Cave Hill, Barbados) • Aloha Ruby (Honolulu, HI) • and many more.
+      Business of Software (Boston, MA) • RubyConf Kenya (Ongata Rongai, Kenya) • ConFoo (Montreal & Vancouver, Canada) • Ancient City Ruby (St. Augustine, FL) • in5 Innovation Centre (Dubai, UAE) • Rubyfuza (Cape Town, South Africa) • ! (Chicago, IL) • LinuxBarbados (Cave Hill, Barbados) • Aloha Ruby (Honolulu, HI) • and many more.
     </p>
   </div>
 </section>

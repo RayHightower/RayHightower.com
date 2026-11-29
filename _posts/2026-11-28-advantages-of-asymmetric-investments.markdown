@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Advantages of Asymmetric Investments
+title:  Advantages of  Investments
 date:   2026-12-01
 comments: true
 tags: [ Business, Investment ]
@@ -11,7 +11,7 @@ published: true
 <iframe width="560" height="315" src="https://www.youtube.com/embed/BIzYBCQts-4?si=KAGpedjqfRinI7MV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-One powerful lesson I’ve learned since investing in real estate: The concept of asymmetric investments. Asymmetric investments are opportunities where the downside is limited while the upside is potentially huge.
+One powerful lesson I’ve learned since investing in real estate: The concept of  investments.  investments are opportunities where the downside is limited while the upside is potentially huge.
 
 The idea is summarized in the 1-minute video, above. 
 
@@ -19,11 +19,11 @@ The idea is summarized in the 1-minute video, above.
 
 As many of you know, videos and blog posts are a few of the tools I use to immerse myself in powerful investing concepts. I’m grateful to the people in Arizona who have taught me about this approach. Special thanks to two of my mentors, [Hunter Thompson](https://www.linkedin.com/in/hunterlthompsonofficial/) and [Tyler Lyons](https://www.linkedin.com/in/tyler-lyons-realestate/), who even named their firm after the idea.
 
-### Asymmetric Investments, Defined
+###  Investments, Defined
 
-An asymmetric investment has a floor under the loss and no real ceiling on the gain. You define and contain the risk up front. When we fortify the downside, we position ourselves to ride the waves of the market even in the face of pain. And when the sun shines, we reap the rewards.
+An  investment has a floor under the loss and no real ceiling on the gain. You define and contain the risk up front. When we fortify the downside, we position ourselves to ride the waves of the market even in the face of pain. And when the sun shines, we reap the rewards.
 
-Most investments are more balanced. What you can lose roughly matches what you can gain. Asymmetric ones tilt the outcomes in favor of the investor. The goals is to capture more of the upside than the downside.
+Most investments are more balanced. What you can lose roughly matches what you can gain.  ones tilt the outcomes in favor of the investor. The goals is to capture more of the upside than the downside.
 
 ### Applied to Multifamily
 
@@ -43,7 +43,7 @@ Look for situations where the purchase price already builds in a margin of safet
 
 My partners and I are applying this approach to deals that we are currently underwriting and reviewing. Some investors are fearful of the market. When that happens, opportunities open up for investors who are willing to put in the work. Willing to apply the discipline.
 
-Markets move. Interest rates change. Supply and demand shift. An asymmetric structure does not eliminate risk, but it changes the shape of the outcomes. When things go well, you participate. When they do not, the damage is contained.
+Markets move. Interest rates change. Supply and demand shift. An  structure does not eliminate risk, but it changes the shape of the outcomes. When things go well, you participate. When they do not, the damage is contained.
 
 That is a lesson Arizona has reinforced for me, and one I continue to study.
 

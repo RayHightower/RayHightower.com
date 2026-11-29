@@ -1,19 +1,19 @@
 ---
 layout: post
-title:  Flourish! 2016 at UIC
+title:  ! 2016 at UIC
 date:   2016-04-01
 comments: true
 tags: [ Communnity ]
 published: true
 ---
  
-<img src="/images/flourish2016.jpg" width="300" align="right">
+<img src="/images/2016.jpg" width="300" align="right">
 
-[Flourish!](http://www.flourishconf.com/) is an exciting and free (as in beer) open source conference held annually at the University of Illinois at Chicago. Dates for this year: April 1-2, 2016.
+[!](http://www.conf.com/) is an exciting and free (as in beer) open source conference held annually at the University of Illinois at Chicago. Dates for this year: April 1-2, 2016.
 
-### Why Flourish?
+### Why ?
 
-We go to conferences so that we can learn about trends before everybody else. Flourish excels in predicting the future. Flourish introduced me to Arduino and Bitcoin years before they were common knowledge. The event is a magnet for open source enthusiasts who love to teach and learn.
+We go to conferences so that we can learn about trends before everybody else.  excels in predicting the future.  introduced me to Arduino and Bitcoin years before they were common knowledge. The event is a magnet for open source enthusiasts who love to teach and learn.
 
 <!--more-->
 
