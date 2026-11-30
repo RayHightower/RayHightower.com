@@ -321,9 +321,10 @@ a:hover {
 
 /* ===== PROJECT LOGOS / RESOURCES ===== */
 .project-logos {
-  padding: 2.5rem 1rem;
+  padding: 3.5rem 1rem;
   background: #fff;
   border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
 }
 
 .project-logos > .container > h2,
@@ -338,9 +339,8 @@ a:hover {
   padding: 0.6rem 1.5rem;
   border-radius: 6px;
   display: inline-block;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
+  min-width: 280px;
+  box-sizing: border-box;
 }
 
 .section-intro {
@@ -405,7 +405,8 @@ a:hover {
 /* Homepage book band */
 .home-book {
   background: #f0fdf4;
-  padding: 3rem 1.25rem;
+  padding: 3.5rem 1.25rem;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
 }
 
 .home-book-inner {
@@ -685,8 +686,9 @@ article img.align-left {
 
 /* ===== TAG CLOUD (homepage) ===== */
 .home-tags {
-  padding: 3rem 1.25rem;
+  padding: 3.5rem 1.25rem;
   background: #fff;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
 }
 
 .home-tags-intro {
