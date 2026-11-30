@@ -323,8 +323,13 @@ a:hover {
 .project-logos {
   padding: 3.5rem 1rem;
   background: #fff;
-  border-bottom: 1px solid #e5e7eb;
-  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+  border-top: 1px solid #e5e7eb;
+}
+
+.project-logos > .container,
+.home-book > .container,
+.home-tags > .container {
+  text-align: center;
 }
 
 .project-logos > .container > h2,
@@ -406,7 +411,7 @@ a:hover {
 .home-book {
   background: #f0fdf4;
   padding: 3.5rem 1.25rem;
-  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+  border-top: 1px solid #e5e7eb;
 }
 
 .home-book-inner {
@@ -415,6 +420,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 2.25rem;
+  text-align: left;
 }
 
 .home-book-cover-link {
@@ -688,7 +694,7 @@ article img.align-left {
 .home-tags {
   padding: 3.5rem 1.25rem;
   background: #fff;
-  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+  border-top: 1px solid #e5e7eb;
 }
 
 .home-tags-intro {
