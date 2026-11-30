@@ -7,6 +7,10 @@ module Jekyll
       return unless site.layouts.key?('tag')
 
       site.tags.each do |tag, posts|
+        # Next two lines requested by Grok/RTH as we debug this script. 11/30/2026.
+        puts "DEBUG tags: #{site.tags.keys.inspect}"
+        puts "DEBUG Traction posts: #{site.tags['Traction']&.map(&:title).inspect}"
+
         next if tag.nil? || tag.empty?
         site.pages << TagPage.new(site, site.source, tag, posts)
       end
