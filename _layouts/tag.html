@@ -3,6 +3,7 @@ layout: page
 ---
 
 <ul class="tag-posts">
+  <!-- DEBUG: {{ page.posts | map: "title" | join: ", " }} -->
 {% for post in page.posts %}
   <li>
     <a href="{{ post.url }}">{{ post.title }}</a>
