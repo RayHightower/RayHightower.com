@@ -765,6 +765,48 @@ article img.align-left {
   text-decoration: none;
 }
 
+/* ===== FOOTER ===== */
+.site-footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1.8rem 1rem;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-socmed {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+.footer-socmed a,
+.footer-socmed a i,
+.site-footer a,
+.site-footer i {
+  color: #ffffff !important;
+  margin: 0 0.4rem;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+
+.footer-socmed a:hover,
+.footer-socmed a:hover i {
+  opacity: 1;
+  color: #ffffff !important;
+}
+
+.events-footer,
+.sidebar-events,
+.sidebar-socmed,
+.sidebar-bottom {
+  display: none !important;
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .header-inner {
