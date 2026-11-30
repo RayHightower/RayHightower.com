@@ -12,6 +12,7 @@ html {
   font-size: 16px;
   line-height: 1.5;
   -webkit-text-size-adjust: 100%;
+  height: 100%;
 }
 
 body {
@@ -21,6 +22,9 @@ body {
   color: #333;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 img {
@@ -51,6 +55,7 @@ a:hover {
   padding-top: env(safe-area-inset-top);
   -webkit-transform: translateZ(0);
   transform: translateZ(0);
+  flex-shrink: 0;
 }
 
 .header-inner {
@@ -321,9 +326,9 @@ a:hover {
   border-bottom: 1px solid #e5e7eb;
 }
 
-.project-logos h2,
-.home-book h2,
-.home-tags h2 {
+.project-logos > .container > h2,
+.home-book > .container > h2,
+.home-tags > .container > h2 {
   font-size: 1.7rem;
   font-weight: 700;
   text-align: center;
@@ -606,6 +611,7 @@ article {
   margin: 0 auto;
   padding: 2.5rem 1.5rem;
   line-height: 1.7;
+  flex: 1 0 auto;
 }
 
 /* Floated post images: align=right/left plus optional classes */
@@ -776,6 +782,8 @@ article img.align-left {
   text-align: center;
   padding: 1.8rem 1rem;
   font-size: 0.95rem;
+  margin-top: auto;
+  flex-shrink: 0;
 }
 
 .site-footer p {
