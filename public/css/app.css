@@ -322,10 +322,20 @@ a:hover {
 }
 
 .project-logos h2,
-.home-book h2 {
+.home-book h2,
+.home-tags h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
   text-align: center;
-  margin: 0 0 0.75rem;
-  font-size: 1.6rem;
+  margin: 0 auto 1.5rem;
+  background: #111;
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  border-radius: 6px;
+  display: inline-block;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .section-intro {
@@ -671,12 +681,6 @@ article img.align-left {
 .home-tags {
   padding: 3rem 1.25rem;
   background: #fff;
-}
-
-.home-tags h2 {
-  text-align: center;
-  margin: 0 0 1.5rem;
-  font-size: 1.6rem;
 }
 
 .home-tags-intro {
