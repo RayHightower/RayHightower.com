@@ -7,10 +7,6 @@ module Jekyll
       return unless site.layouts.key?('tag')
 
       site.tags.each do |tag, posts|
-        # Next two lines requested by Grok/RTH as we debug this script. 11/30/2026.
-        puts "DEBUG tags: #{site.tags.keys.inspect}"
-        puts "DEBUG Traction posts: #{site.tags['Traction']&.map(&:title).inspect}"
-
         next if tag.nil? || tag.empty?
         site.pages << TagPage.new(site, site.source, tag, posts)
       end
@@ -29,6 +25,13 @@ module Jekyll
       self.data['tag']   = tag
       self.data['posts'] = posts
       self.data['title'] = tag
+
+      # Write the list directly so we do not depend on the layout loop
+      list = posts.map do |post|
+        %(<li><a href="#{post.url}">#{post.title}</a> <span class="tag-post-date">#{post.date.strftime("%d %b %Y")}</span></li>)
+      end.join("\n")
+
+      self.content = %(<ul class="tag-posts">\n#{list}\n</ul>)
     end
   end
 end
