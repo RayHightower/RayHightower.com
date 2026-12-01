@@ -63,7 +63,7 @@ task :build do
     next if fm['published'] == false
     title = fm['title'] || File.basename(path)
     date = fm['date']
-    url = "/blog/" + path.sub(%r{.*_posts/}, '').sub(/\.markdown$/, '/').sub(/\.md$/, '/')
+    url = "/blog/#{date.strftime('%Y/%m/%d')}/#{File.basename(path, '.*').sub(/^\d{4}-\d{2}-\d{2}-/, '')}/"
     Array(fm['tags']).each do |tag|
       tag_posts[tag.to_s] << { title: title, date: date, url: url }
     end
