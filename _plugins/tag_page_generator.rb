@@ -19,6 +19,7 @@ module Jekyll
       @name = 'index.html'
 
       self.process(@name)
+      self.data = {}
 
       list = posts.map do |post|
         %(<li><a href="#{post.url}">#{post.title}</a> <span class="tag-post-date">#{post.date.strftime("%d %b %Y")}</span></li>)
