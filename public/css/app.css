@@ -865,7 +865,17 @@ article img.align-left {
     flex-wrap: wrap;
   }
 
+  /* Flatten More menu on mobile */
+  .nav-more {
+    display: contents;
+  }
+
+  .nav-more-toggle {
+    display: none;
+  }
+
   .nav-more-menu {
+    display: contents;
     position: static;
     background: transparent;
     border: none;
@@ -874,6 +884,7 @@ article img.align-left {
   }
 
   .nav-more-menu a {
+    display: block;
     padding: 0.6rem 1rem;
   }
 }
