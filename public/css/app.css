@@ -1,7 +1,3 @@
-/* Modern sticky header + full-width hero + clean sections + hamburger + Speaking page + Search + Featured Video + Blog Cards */
-
-@import url('https://fonts.googleapis.com/css?family=Arvo:700');
-
 /* ===== BASE RESETS (replaces what Poole used to provide) ===== */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -40,6 +36,25 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+/* Responsive YouTube embeds */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* ===== STICKY HEADER ===== */
