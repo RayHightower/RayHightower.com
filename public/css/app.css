@@ -1,3 +1,7 @@
+/* Modern sticky header + full-width hero + clean sections + hamburger + Speaking page + Search + Featured Video + Blog Cards */
+
+@import url('https://fonts.googleapis.com/css?family=Arvo:700');
+
 /* ===== BASE RESETS (replaces what Poole used to provide) ===== */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -350,17 +354,28 @@ a:hover {
 .project-logos > .container > h2,
 .home-book > .container > h2,
 .home-tags > .container > h2 {
-  font-size: 1.7rem;
+  font-size: 2.2rem;
   font-weight: 700;
   text-align: center;
-  margin: 0 auto 1.5rem;
-  background: #111;
-  color: #fff;
-  padding: 0.6rem 1.5rem;
-  border-radius: 6px;
-  display: inline-block;
-  min-width: 280px;
-  box-sizing: border-box;
+  margin: 0 auto 0.4rem;
+  background: none;
+  color: #111;
+  padding: 0;
+  border-radius: 0;
+  display: block;
+  min-width: 0;
+  position: relative;
+}
+
+.project-logos > .container > h2::after,
+.home-book > .container > h2::after,
+.home-tags > .container > h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #1a7a4c;
+  margin: 0.55rem auto 0;
 }
 
 .section-intro {
