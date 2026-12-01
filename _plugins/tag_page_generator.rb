@@ -22,8 +22,14 @@ module Jekyll
       self.data = {}
 
       list = posts.map do |post|
+      begin
         %(<li><a href="#{post.url}">#{post.title}</a> <span class="tag-post-date">#{post.date.strftime("%d %b %Y")}</span></li>)
+      rescue => e
+        puts "ERROR on #{post.title rescue 'unknown'}: #{e.message}"
+        %(<li>ERROR: #{e.message}</li>)
+      end
       end.join("\n")
+
 
       html = <<~HTML
         <!DOCTYPE html>
