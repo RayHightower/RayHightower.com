@@ -47,30 +47,58 @@ task :build do
   puts "Building site..."
   sh "bundle exec jekyll build"
 
-  puts "Refreshing tags/ folder..."
+  puts "Writing tag pages..."
+  require 'yaml'
+  require 'fileutils'
+
   FileUtils.rm_rf("tags")
-  FileUtils.cp_r("_site/tags", "tags")
+  FileUtils.mkdir_p("tags")
 
-  puts "\nCount comparison (YAML front-matter vs generated pages):"
+  tag_posts = Hash.new { |h, k| h[k] = [] }
 
-  # Build accurate counts from YAML front-matter (published posts only)
-  tag_counts = Hash.new(0)
   Dir.glob('_posts/**/*.{markdown,md}').each do |path|
     content = File.read(path)
     next unless content =~ /\A---\s*\n(.*?)\n---\s*\n/m
     fm = YAML.load($1) || {}
     next if fm['published'] == false
-    Array(fm['tags']).each { |t| tag_counts[t.to_s] += 1 }
+    title = fm['title'] || File.basename(path)
+    date = fm['date']
+    url = "/blog/" + path.sub(%r{.*_posts/}, '').sub(/\.markdown$/, '/').sub(/\.md$/, '/')
+    Array(fm['tags']).each do |tag|
+      tag_posts[tag.to_s] << { title: title, date: date, url: url }
+    end
   end
 
-  %w[Business Community Education Leadership Ruby IoT Real_Estate].each do |tag|
-    yaml_count = tag_counts[tag] || 0
-    slug = tag.downcase.gsub('_', '-')
-    page_path = "tags/#{slug}/index.html"
-    page_count = File.exist?(page_path) ? `grep -c "<li>" #{page_path} 2>/dev/null`.strip.to_i : 0
-    status = yaml_count == page_count ? "OK" : "MISMATCH"
-    puts "  #{tag.ljust(14)}  YAML: #{yaml_count.to_s.rjust(3)}  page: #{page_count.to_s.rjust(3)}  #{status}"
+  tag_posts.each do |tag, posts|
+    slug = tag.downcase.gsub(/[^a-z0-9]+/, '-').gsub(/^-|-$/, '')
+    dir = "tags/#{slug}"
+    FileUtils.mkdir_p(dir)
+
+    list = posts.sort_by { |p| p[:date] || Date.new(2000) }.reverse.map do |post|
+      %(<li><a href="#{post[:url]}">#{post[:title]}</a></li>)
+    end.join("\n")
+
+    html = <<~HTML
+      <!DOCTYPE html>
+      <html lang="en-us">
+      <head>
+        <meta charset="utf-8">
+        <title>#{tag} · RayHightower.com</title>
+        <link rel="stylesheet" href="/public/css/app.css">
+      </head>
+      <body>
+        <div class="page">
+          <h1 class="page-title">#{tag}</h1>
+          <ul class="tag-posts">
+            #{list}
+          </ul>
+        </div>
+      </body>
+      </html>
+    HTML
+
+    File.write("#{dir}/index.html", html)
   end
 
-  puts "\nTag pages updated in tags/"
+  puts "\nTag pages written to tags/"
 end
