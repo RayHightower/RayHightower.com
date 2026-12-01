@@ -74,7 +74,10 @@ task :build do
     dir = "tags/#{slug}"
     FileUtils.mkdir_p(dir)
 
-    list = posts.sort_by { |p| p[:date] || Date.new(2000) }.reverse.map do |post|
+    list = posts.sort_by { |p| 
+      d = p[:date]
+      d.is_a?(Date) || d.is_a?(Time) ? d : (Date.parse(d.to_s) rescue Date.new(2000))
+    }.reverse.map do |post|
       %(<li><a href="#{post[:url]}">#{post[:title]}</a></li>)
     end.join("\n")
 
