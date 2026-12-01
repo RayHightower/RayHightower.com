@@ -4,8 +4,6 @@ module Jekyll
     priority :low
 
     def generate(site)
-      return unless site.layouts.key?('tag')
-
       site.tags.each do |tag, posts|
         next if tag.nil? || tag.empty?
         site.pages << TagPage.new(site, site.source, tag, posts)
@@ -21,18 +19,42 @@ module Jekyll
       @name = 'index.html'
 
       self.process(@name)
-      self.read_yaml(File.join(base, '_layouts'), 'tag.html')
-      self.data['tag']   = tag
-      self.data['posts'] = posts
-      self.data['title'] = tag
 
-      # Write the list directly so we do not depend on the layout loop
-      puts "DEBUG writing Traction: #{posts.map(&:title).inspect}" if tag == "Traction" # per Grok on 11/30/2026 at 10:03pm Phx time
       list = posts.map do |post|
         %(<li><a href="#{post.url}">#{post.title}</a> <span class="tag-post-date">#{post.date.strftime("%d %b %Y")}</span></li>)
       end.join("\n")
 
-      self.content = %(<ul class="tag-posts">\n#{list}\n</ul>)
+      html = <<~HTML
+        <!DOCTYPE html>
+        <html lang="en-us">
+        <head>
+          <meta charset="utf-8">
+          <title>#{tag} · RayHightower.com</title>
+          <link rel="stylesheet" href="/public/css/app.css">
+        </head>
+        <body>
+          <header class="site-header">
+            <div class="header-inner">
+              <a href="/" class="logo-link">
+                <img src="/assets/images/RayHightower-logo.svg" alt="RayHightower.com" class="site-logo">
+              </a>
+            </div>
+          </header>
+          <div class="page">
+            <h1 class="page-title">#{tag}</h1>
+            <ul class="tag-posts">
+              #{list}
+            </ul>
+          </div>
+          <footer class="site-footer">
+            <p>Copyright &copy; 2026 <a href="/">RayHightower.com</a></p>
+          </footer>
+        </body>
+        </html>
+      HTML
+
+      self.content = html
+      self.data['layout'] = nil
     end
   end
 end
