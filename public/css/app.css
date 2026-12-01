@@ -897,4 +897,15 @@ article img.align-left {
   .home-book-cover {
     width: 180px;
   }
+
+  .featured-book {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .featured-book-cover {
+    width: 200px;
+  }
 }
