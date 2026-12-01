@@ -37,7 +37,8 @@ module Jekyll
           </body>
           </html>
         HTML
-
+        puts "WRITING #{dir}/index.html with #{posts.size} posts" if tag == "Traction"
+        puts "HTML length: #{html.length}" if tag == "Traction"
         File.write(File.join(dir, 'index.html'), html)
       end
     end
