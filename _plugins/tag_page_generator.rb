@@ -4,6 +4,7 @@ module Jekyll
     priority :low
 
     def generate(site)
+      puts "PLUGIN LOADED - generating tags" # Debug line added per Grok on 11/30/2026 at 10:47pm
       site.tags.each do |tag, posts|
         next if tag.nil? || tag.empty?
         site.pages << TagPage.new(site, site.source, tag, posts)
