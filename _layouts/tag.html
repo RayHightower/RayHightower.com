@@ -2,12 +2,4 @@
 layout: page
 ---
 
-<ul class="tag-posts">
-  <!-- DEBUG: {{ page.posts | map: "title" | join: ", " }} -->
-{% for post in page.posts %}
-  <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-    <span class="tag-post-date">{{ post.date | date: "%d %b %Y" }}</span>
-  </li>
-{% endfor %}
-</ul>
+{{ content }}
