@@ -857,6 +857,13 @@ article img.align-left {
   display: none !important;
 }
 
+/* Offset for sticky header when jumping to section anchors */
+#resources,
+#books,
+#blog-categories {
+  scroll-margin-top: 130px;
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
   .header-inner {
