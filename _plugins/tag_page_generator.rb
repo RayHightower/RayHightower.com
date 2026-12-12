@@ -16,7 +16,11 @@ module Jekyll
         FileUtils.mkdir_p(dir)
 
         list = posts.map do |post|
-          %(<li><a href="#{post.url}">#{post.title}</a> <span class="tag-post-date">#{post.date.strftime("%d %b %Y")}</span></li>)
+          title = post.data['title']
+          date  = post.data['date']
+          url   = post.url   # this one is a real method, so no deprecation
+
+          %(<li><a href="#{url}">#{title}</a> <span class="tag-post-date">#{date.strftime("%d %b %Y")}</span></li>)
         end.join("\n")
 
         html = <<~HTML
@@ -37,6 +41,7 @@ module Jekyll
           </body>
           </html>
         HTML
+
         puts "WRITING #{dir}/index.html with #{posts.size} posts" if tag == "Traction"
         puts "HTML length: #{html.length}" if tag == "Traction"
         File.write(File.join(dir, 'index.html'), html)
