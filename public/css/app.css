@@ -863,6 +863,9 @@ article img.align-left {
 #blog-categories {
   scroll-margin-top: 130px;
 }
+#business-systems {
+  scroll-margin-top: 130px;
+}
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1100px) {
