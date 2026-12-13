@@ -72,13 +72,15 @@ title: Home
     <div class="tag-cloud">
     {% capture tags %}
       {% for tag in site.tags %}
-        {{ tag[0] }}
+        {{ tag[0] | downcase }}|{{ tag[0] }}
       {% endfor %}
     {% endcapture %}
     {% assign sortedtags = tags | split:' ' | sort %}
 
-    {% for tag in sortedtags %}
-      {% if tag != "" %}
+    {% for item in sortedtags %}
+      {% if item != "" %}
+        {% assign parts = item | split:'|' %}
+        {% assign tag = parts[1] %}
         {% assign count = site.tags[tag].size %}
         {% if count >= 5 %}
           {% assign size_class = "tag-size-lg" %}
