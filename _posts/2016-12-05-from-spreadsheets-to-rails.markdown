@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  From Spreadsheets to Rails
-date:   2016-12-05
+title: From Spreadsheets to Rails
+date: 2016-12-05
 comments: true
-tags: [ Business, Ruby, Rails, TDD, UXD ]
+tags:
+- Business
+- Ruby
+- Rails
 published: true
 ---
-
 <img src="/images/spreadsheet_circular_reference.jpg" align="center" style="margin-left:10px;" alt="spreadsheet to rails" title="spreadsheet to rails">
 
 Excel spreadsheets are ok for quick analysis, but when the rows are too many and the formulas are too complex, recalc time slows to a crawl. Plus, sharing a spreadsheet is cumbersome due to security and version control headaches. One solution: Moving away from the spreadsheet, and building a web app instead.

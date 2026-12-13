@@ -3,7 +3,7 @@ layout: post
 title:  What About Interest Rates?
 date:   2024-04-29
 comments: true
-tags: 
+tags: [ Finance, Real_Estate ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  What Is Asset Management?
 date:   2022-04-30
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
   

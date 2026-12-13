@@ -3,7 +3,7 @@ layout: post
 title:  New Chapter in Los Angeles
 date:   2018-02-03
 comments: true
-tags: 
+tags: [ Business, Software_Dev ]
 published: true
 ---
 <img style="margin-left:20px" src="/images/LA_palm_tree_8thLight.jpg" width="300" height="225" align="right" alt="Los Angeles - Ray Hightower" title="Los Angeles - Ray Hightower">

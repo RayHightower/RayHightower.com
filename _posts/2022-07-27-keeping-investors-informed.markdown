@@ -3,7 +3,7 @@ layout: post
 title:  Keeping Investors Informed
 date:   2022-07-27
 comments: true
-tags: 
+tags: [ Investment ]
 published: true
 ---
 <img src="/images/Willetta_Phoenix_RayHightower_1024.jpg" align="center" width="500" padding="20" alt="Willetta Apartments in Phoenix, AZ, USA" title="Willetta Apartments in Phoenix, AZ, USA" />

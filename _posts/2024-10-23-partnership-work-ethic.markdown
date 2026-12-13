@@ -3,7 +3,7 @@ layout: post
 title:  Partnership + Work Ethic
 date:   2024-10-22
 comments: true
-tags: 
+tags: [ Business, Real_Estate ]
 published: true
 ---
 <div class="video-container">

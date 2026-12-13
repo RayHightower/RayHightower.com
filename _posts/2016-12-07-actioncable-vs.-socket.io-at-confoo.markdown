@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  ActionCable vs. Socket.io at ConFoo
-date:   2016-12-07
+title: ActionCable vs. Socket.io at ConFoo
+date: 2016-12-07
 comments: true
-tags: [ NodeJS, Rails, Ruby ]
+tags:
+- Rails
+- Ruby
 published: true
 ---
-
 How do you achieve real time, bi-directional, event-based communications in your apps? The Socket.io library is tested and true. ActionCable, new with Ruby on Rails version 5, is a challenger. Which solution is better, and why?
 
 This presentation compares Socket.io and ActionCable (included w/Ruby on Rails version 5).

@@ -3,7 +3,7 @@ layout: post
 title:  AI Chainsaw
 date:   2025-06-09
 comments: true
-tags: 
+tags: [ AI ]
 published: true
 ---
 

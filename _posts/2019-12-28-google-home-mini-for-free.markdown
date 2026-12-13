@@ -3,7 +3,7 @@ layout: post
 title:  Google Home Mini for Free?
 date:   2019-12-28
 comments: true
-tags: [ Business, Free, Google ]
+tags: [ Business, IoT ]
 published: true
 ---
 

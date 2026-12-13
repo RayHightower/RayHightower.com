@@ -3,7 +3,7 @@ layout: post
 title:  Investing in Arizona vs California
 date:   2023-02-15
 comments: true
-tags: 
+tags: [ Investment, Real_Estate ]
 published: true
 ---
 

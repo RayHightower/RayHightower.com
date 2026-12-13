@@ -3,7 +3,7 @@ layout: post
 title:  From the Boiler Room
 date:   2024-01-24
 comments: true
-tags: 
+tags:  [ Real_Estate ]
 published: true
 ---
 

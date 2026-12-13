@@ -3,7 +3,7 @@ layout: post
 title:  What Is Due Diligence?
 date:   2024-01-22
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

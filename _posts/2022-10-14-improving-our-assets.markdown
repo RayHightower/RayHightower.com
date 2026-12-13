@@ -3,7 +3,7 @@ layout: post
 title:  Improving Our Assets
 date:   2022-10-14
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

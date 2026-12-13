@@ -3,7 +3,7 @@ layout: post
 title:  Lunch + AI for Accredited Investors
 date:   2025-01-07
 comments: true
-tags: 
+tags: [ AI ]
 published: true
 ---
 

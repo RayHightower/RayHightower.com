@@ -3,7 +3,7 @@ layout: post
 title:  What Is Cost Segregation?
 date:   2024-10-04
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

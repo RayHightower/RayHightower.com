@@ -3,7 +3,7 @@ layout: post
 title:  Animated Graphics in Ruby
 date:   2017-02-15
 comments: true
-tags: [ Ruby ]
+tags: [ Ruby, Software_Dev ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Risk vs Optimism
 date:   2024-05-31
 comments: true
-tags: 
+tags: [ Investment, Real_Estate ]
 published: true
 ---
 

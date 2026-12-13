@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "Managing Dotfiles"
+title: Managing Dotfiles
 date: 2014-04-15 17:13
 comments: true
-tags: [ Community, Linux, OS_X ]
+tags:
+- Community
+- Linux
+- macOS
 ---
 Dotfiles, the configuration files used by Unix-like machines, can become disorganized over time. Entropy rules! This article describes my recent attempt to bring order to dotfile chaos. The steps can be summarized as follows:
 

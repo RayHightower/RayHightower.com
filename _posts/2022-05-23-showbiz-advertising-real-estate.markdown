@@ -3,7 +3,7 @@ layout: post
 title:  Showbiz, Advertising, &amp; Real Estate
 date:   2022-05-23
 comments: true
-tags: 
+tags: [ Business, Investment ]
 published: true
 ---
 

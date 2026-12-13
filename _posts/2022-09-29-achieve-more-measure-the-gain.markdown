@@ -3,7 +3,7 @@ layout: post
 title:  To Achieve More, Measure the Gain
 date:   2022-09-29
 comments: true
-tags: 
+tags: [ Business, Leadership ]
 published: true
 ---
 

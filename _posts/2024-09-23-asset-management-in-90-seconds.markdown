@@ -3,7 +3,7 @@ layout: post
 title:  Asset Management in 90 Seconds
 date:   2024-09-23
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

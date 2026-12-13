@@ -3,7 +3,7 @@ layout: post
 title:  Lessons From My Father
 date:   2023-03-08
 comments: true
-tags: 
+tags: [ Faith ]
 published: true
 ---
 <img src="/images/Hightower_Family_Late1960s.png" align="right" width="250" padding="10" alt="Hightower Family Late 1960s" title="Hightower Family Late 1960s" /> 

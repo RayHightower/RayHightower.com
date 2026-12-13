@@ -3,7 +3,7 @@ layout: post
 title:  Warren Buffett on Greed vs Fear
 date:   2024-07-06
 comments: true
-tags: 
+tags: [ Business ]
 published: true
 ---
 

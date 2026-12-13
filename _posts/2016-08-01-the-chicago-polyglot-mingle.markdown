@@ -3,7 +3,7 @@ layout: post
 title:  The Chicago Polyglot Mingle
 date:   2016-08-01
 comments: true
-tags: 
+tags: [ Software_Dev ]
 published: true
 ---
  

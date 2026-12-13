@@ -3,7 +3,7 @@ layout: post
 title:  Lessons from Berkshire Hathaway
 date:   2017-05-09
 comments: true
-tags: 
+tags: [ Business, Investment ]
 published: true
 ---
 

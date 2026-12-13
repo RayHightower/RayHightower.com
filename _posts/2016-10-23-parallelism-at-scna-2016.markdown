@@ -3,7 +3,7 @@ layout: post
 title:  Parallelism at SCNA 2016
 date:   2016-10-24
 comments: true
-tags: [ Education, Parallelism, Parallella, Raspberry_Pi ]
+tags: [ Education, Parallella, Raspberry_Pi ]
 published: true
 ---
 

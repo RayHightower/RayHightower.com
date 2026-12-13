@@ -3,7 +3,7 @@ layout: post
 title:  The Coffee Bean
 date:   2023-05-04
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 

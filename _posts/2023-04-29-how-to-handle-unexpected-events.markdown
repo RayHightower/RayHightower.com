@@ -3,7 +3,7 @@ layout: post
 title:  How to Handle Unexpected Events
 date:   2023-04-29
 comments: true
-tags: 
+tags: [ Business, Leadership, Real_Estate ]
 published: true
 ---
  

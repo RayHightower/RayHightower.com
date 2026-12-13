@@ -3,7 +3,7 @@ layout: post
 title:  Major Milestone Achieved
 date:   2024-05-24
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

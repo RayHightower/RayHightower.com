@@ -3,7 +3,7 @@ layout: post
 title:  Distress + Opportunity
 date:   2023-09-11
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

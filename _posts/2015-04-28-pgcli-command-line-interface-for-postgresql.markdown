@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "pgcli - Command Line Interface for PostgreSQL"
-date: 2015-04-28 11:59:44 -0500
+title: pgcli - Command Line Interface for PostgreSQL
+date: 2015-04-28 11:59:44.000000000 -05:00
 comments: true
 published: true
-tags: [ OS_X, Rails, Ruby ]
+tags:
+- macOS
+- Rails
+- Ruby
 ---
 Debugging is a fact of life when building apps with Rails or any other set of tools. All troubleshooting is easier when we can see what’s going on inside.
 

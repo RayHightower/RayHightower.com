@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  Node-RED on Parallella
-date:   2016-04-25
+title: Node-RED on Parallella
+date: 2016-04-25
 comments: true
-tags: [ IoT, NodeJS, Parallella ]
+tags:
+- IoT
+- Parallella
 published: false
 ---
- 
 Node-RED is a visual wiring tool for the Internet of Things. What does that mean, and why do we care?
 
 When you’re building a project using physical components (atoms) instead of software (bits), physical constraints come into play. For example: Is that jumper cable long enough to connect the two contacts that need connecting? Or is it too long, requiring you to wrap the excess somewhere?

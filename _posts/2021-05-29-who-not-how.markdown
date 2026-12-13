@@ -3,7 +3,7 @@ layout: post
 title:  Who Not How
 date:   2021-05-29
 comments: true
-tags: [ Business, Traction ]
+tags: [ Business, Leadership, Traction ]
 published: true
 ---
  

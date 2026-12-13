@@ -3,7 +3,7 @@ layout: post
 title:  Another Closing!
 date:   2025-12-01
 comments: true
-tags: 
+tags: [ Investment ]
 published: true
 ---
 <img src="/images/Azara_another_closing_20251124.jpg" width="600" alt="ROIClear Closing in Tempe, AZ, USA" title="ROIClear Closing in Tempe, AZ, USA" />   

@@ -3,7 +3,7 @@ layout: post
 title:  The Slight Edge
 date:   2021-05-31
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 

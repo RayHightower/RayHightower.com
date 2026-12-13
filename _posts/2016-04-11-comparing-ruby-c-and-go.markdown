@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  Comparing Ruby, C, and Go
-date:   2016-04-11
+title: Comparing Ruby, C, and Go
+date: 2016-04-11
 comments: true
-tags: [ Community, C, Go, Ruby ]
+tags:
+- Community
+- Ruby
 published: true
 ---
-
 <img src="/images/ruby_c_go_comparison.png" width="250" align="right" style="margin-left:10px;" alt="puzzle for comparing Ruby, C, and Go" title="puzzle for comparing Ruby, C, and Go">
 
 What do we learn when we solve the same problem in Ruby, C, and [Go](/blog/2013/06/22/preparing-for-parallella-64-cores-installing-go-on-mac-os-x/)? How might the solutions differ in flexibility, readability, and performance?

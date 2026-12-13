@@ -3,7 +3,7 @@ layout: post
 title:  AI Just Got Good Enough
 date:   2025-05-14
 comments: true
-tags: 
+tags: [ AI ]
 published: true
 ---
 

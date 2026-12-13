@@ -3,7 +3,7 @@ layout: post
 title:  Mob Programming + Fullstack Open Source at 8th Light
 date:   2018-02-15
 comments: true
-tags: [ Community ]
+tags: [ Software_Dev ]
 published: true
 ---
 

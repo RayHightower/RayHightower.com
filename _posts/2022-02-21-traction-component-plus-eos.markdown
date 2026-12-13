@@ -3,7 +3,7 @@ layout: post
 title:  The Traction Component + EOS
 date:   2022-02-21
 comments: true
-tags: 
+tags: [ Business, Leadership, Traction ]
 published: true
 ---
 

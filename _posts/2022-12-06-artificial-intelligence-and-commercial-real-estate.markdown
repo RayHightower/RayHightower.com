@@ -3,7 +3,7 @@ layout: post
 title:  Artificial Intelligence and Commercial Real Estate
 date:   2022-12-06
 comments: true
-tags: 
+tags: [ AI ]
 published: true
 ---
  

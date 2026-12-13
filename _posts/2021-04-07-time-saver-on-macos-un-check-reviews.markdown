@@ -3,7 +3,7 @@ layout: post
 title:  Time Saver on macOS&colon; Un-Check Reviews
 date:   2021-04-07
 comments: true
-tags: macOS, Apple
+tags: [ Apple, macOS ]
 published: true
 ---
 

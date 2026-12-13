@@ -3,7 +3,7 @@ layout: post
 title:  RaiseFest Celebrates Capitalism
 date:   2024-02-27
 comments: true
-tags: 
+tags: [ Capitalism, Finance ]
 published: true
 ---
 

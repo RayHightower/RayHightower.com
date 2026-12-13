@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>Parallella · RayHightower.com</title>
+  <link rel="stylesheet" href="/public/css/app.css">
+  <link rel="stylesheet" href="/fonts/font-awesome/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-link">
+        <img src="/assets/images/RayHightower-logo.svg" alt="RayHightower.com" class="site-logo">
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <a href="/about/">About</a>
+        <a href="/speaking/">Speaking</a>
+        <a href="/books/">Books</a>
+        <div class="nav-more">
+          <span class="nav-more-toggle" aria-haspopup="true">More...</span>
+          <div class="nav-more-menu">
+            <a href="/blog/">Blog</a>
+            <a href="/poetry/">Poetry</a>
+            <a href="/contact/">Contact</a>
+          </div>
+        </div>
+        <a href="/search/"><i class="fa fa-search"></i> Search</a>
+      </nav>
+    </div>
+  </header>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('main-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          const isOpen = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen);
+          toggle.textContent = isOpen ? '✕' : '☰';
+        });
+      }
+    });
+  </script>
+  <div class="page">
+    <h1 class="page-title">Parallella</h1>
+    <ul class="tag-posts">
+      <li><a href="/blog/2016/10/24/parallelism-at-scna-2016/">Parallelism at SCNA 2016</a></li>
+<li><a href="/blog/2016/09/12/the-business-of-parallelism/">The Business of Parallelism</a></li>
+<li><a href="/blog/2016/04/08/ancient-city-ruby-2016/">Ancient City Ruby 2016</a></li>
+<li><a href="/blog/2016/03/08/parallelism-at-geekfest/">Parallelism at Geekfest</a></li>
+<li><a href="/blog/2016/02/26/confoo-in-montreal/">ConFoo in Montreal</a></li>
+<li><a href="/blog/2016/02/10/git-config-for-parallella/">Git Config for Parallella</a></li>
+<li><a href="/blog/2015/12/09/chicago-acm-and-parallella/">ACM Chicago and Parallella</a></li>
+<li><a href="/blog/2015/12/08/how-to-run-headless-parallella/">How to Run a Headless Parallella</a></li>
+<li><a href="/blog/2015/12/02/wrestling-with-internet-of-things-iot/">Wrestling With IoT</a></li>
+<li><a href="/blog/2015/11/16/parallella-in-5-minutes-rubyconf-2015/">Parallella in 5 Minutes at RubyConf 2015</a></li>
+<li><a href="/blog/2015/08/22/madison-ruby-and-parallella/">Madison+ Ruby and Parallella (with Video)</a></li>
+<li><a href="/blog/2015/08/03/designed-at-west-point-3d-printed-at-blue1647/">Designed at West Point. 3D Printed at BLUE1647.</a></li>
+<li><a href="/blog/2015/06/30/parallella-examples/">Parallella Examples</a></li>
+<li><a href="/blog/2015/06/25/3d-printing-at-blue1647/">3D Printing at BLUE1647</a></li>
+<li><a href="/blog/2015/05/27/massively-parallel-parallella/">Massively Parallel Parallella</a></li>
+<li><a href="/blog/2014/09/09/solar-powered-parallella/">Solar Powered Parallella</a></li>
+<li><a href="/blog/2014/07/21/rvm-and-parallella-what-a-difference-a-shell-makes/">RVM and Parallella: What a Difference a Shell Makes</a></li>
+<li><a href="/blog/2014/07/07/parallella-quick-start-guide-with-gotchas/">Parallella Quick Start Guide (with gotchas)</a></li>
+<li><a href="/blog/2013/11/10/a-portable-hack-for-parallella/">A Portable Hack for Parallella</a></li>
+<li><a href="/blog/2013/06/22/preparing-for-parallella-64-cores-installing-go-on-mac-os-x/">Prep for Parallella's 64 Cores: Installing Go on Mac OS X</a></li>
+    </ul>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-socmed">
+      <a href="https://x.com/rayhightower"><i class="fab fa-square-x-twitter"></i></a>
+      <a href="https://linkedin.com/in/rayhightower"><i class="fab fa-square-linkedin"></i></a>
+      <a href="https://youtube.com/@ROIClear"><i class="fab fa-square-youtube"></i></a>
+      <a href="https://github.com/rayhightower"><i class="fab fa-square-github"></i></a>
+    </div>
+    <p>Copyright &copy; 2026 <a href="/">RayHightower.com</a></p>
+  </footer>
+</body>
+</html>

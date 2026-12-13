@@ -3,7 +3,7 @@ layout: post
 title:  Focus on the One Thing
 date:   2021-02-01
 comments: true
-tags: Business
+tags: [ Leadership ]
 published: true
 ---
 

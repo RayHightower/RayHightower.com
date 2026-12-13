@@ -3,7 +3,7 @@ layout: post
 title:  Apartment Acquisitions
 date:   2022-07-14
 comments: true
-tags: 
+tags: [ Real_Estate ]
 published: true
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  Bad News Does Not Get Better With Time
 date:   2024-11-21
 comments: true
-tags: 
+tags: [ Business ]
 published: true
 ---
 

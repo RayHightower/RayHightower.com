@@ -3,7 +3,7 @@ layout: post
 title:  Hard or Easy? Get It Done.
 date:   2025-03-01
 comments: true
-tags: 
+tags: [ Business ]
 published: true
 ---
  

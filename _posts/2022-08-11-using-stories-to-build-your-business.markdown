@@ -3,7 +3,7 @@ layout: post
 title:  Using Stories to Build Your Business
 date:   2022-08-11
 comments: true
-tags: 
+tags: [ Leadership ]
 published: true
 ---
 <img src="/images/building_a_story_brand.jpg" align="right" width="250" padding="10" alt="Building A Story Brand by Donald Miller" title="Building A Story Brand by Donald Miller" /> 

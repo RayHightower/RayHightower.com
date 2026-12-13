@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>Linux · RayHightower.com</title>
+  <link rel="stylesheet" href="/public/css/app.css">
+  <link rel="stylesheet" href="/fonts/font-awesome/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-link">
+        <img src="/assets/images/RayHightower-logo.svg" alt="RayHightower.com" class="site-logo">
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <a href="/about/">About</a>
+        <a href="/speaking/">Speaking</a>
+        <a href="/books/">Books</a>
+        <div class="nav-more">
+          <span class="nav-more-toggle" aria-haspopup="true">More...</span>
+          <div class="nav-more-menu">
+            <a href="/blog/">Blog</a>
+            <a href="/poetry/">Poetry</a>
+            <a href="/contact/">Contact</a>
+          </div>
+        </div>
+        <a href="/search/"><i class="fa fa-search"></i> Search</a>
+      </nav>
+    </div>
+  </header>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('main-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          const isOpen = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen);
+          toggle.textContent = isOpen ? '✕' : '☰';
+        });
+      }
+    });
+  </script>
+  <div class="page">
+    <h1 class="page-title">Linux</h1>
+    <ul class="tag-posts">
+      <li><a href="/blog/2015/03/19/using-rlwrap-with-mit-scheme-repl/">Using rlwrap with MIT's Scheme REPL</a></li>
+<li><a href="/blog/2015/02/27/raspberry-pi-2-model-b-quad-core/">Raspberry Pi 2 Model B Quad Core</a></li>
+<li><a href="/blog/2014/08/19/openrov-assembly-challenges/">OpenROV Assembly Challenges</a></li>
+<li><a href="/blog/2014/07/25/linuxbarbados-is-global/">LinuxBarbados is Global</a></li>
+<li><a href="/blog/2014/07/21/rvm-and-parallella-what-a-difference-a-shell-makes/">RVM and Parallella: What a Difference a Shell Makes</a></li>
+<li><a href="/blog/2014/06/27/internet-of-things-at-acm/">Internet of Things at ACM</a></li>
+<li><a href="/blog/2014/06/16/citizen-science-with-openrov/">Citizen Science With OpenROV</a></li>
+<li><a href="/blog/2014/04/15/managing-dotfiles/">Managing Dotfiles</a></li>
+<li><a href="/blog/2014/01/06/beaglebone-black-ubuntu-ruby-rails-part-2/">BeagleBone Black Running Ubuntu: Part2 (Plus Ruby on Rails)</a></li>
+<li><a href="/blog/2014/01/02/beaglebone-black-ubuntu-part-1/">BeagleBone Black Running Ubuntu: Part1</a></li>
+<li><a href="/blog/2013/05/31/kali-linux-pentesting/">Kali Linux for Pentesting</a></li>
+<li><a href="/blog/2013/05/22/beaglebone-black-running-ruby-on-rails/">BeagleBone Black, Up & Running</a></li>
+<li><a href="/blog/2013/04/20/ack-written-in-perl-useful-with-ruby/">Ack 2.0: Written in Perl, Useful With Ruby</a></li>
+<li><a href="/blog/2013/03/19/how-to-take-a-raspberry-pi-screenshot/">How to Take a Raspberry Pi Screenshot</a></li>
+<li><a href="/blog/2012/12/24/unix-for-ruby-developers/">Unix for Ruby Developers</a></li>
+    </ul>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-socmed">
+      <a href="https://x.com/rayhightower"><i class="fab fa-square-x-twitter"></i></a>
+      <a href="https://linkedin.com/in/rayhightower"><i class="fab fa-square-linkedin"></i></a>
+      <a href="https://youtube.com/@ROIClear"><i class="fab fa-square-youtube"></i></a>
+      <a href="https://github.com/rayhightower"><i class="fab fa-square-github"></i></a>
+    </div>
+    <p>Copyright &copy; 2026 <a href="/">RayHightower.com</a></p>
+  </footer>
+</body>
+</html>

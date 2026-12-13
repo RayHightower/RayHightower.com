@@ -3,7 +3,7 @@ layout: post
 title:  Celebrating Business with BizDayGlobal
 date:   2022-03-18
 comments: true
-tags: 
+tags: [ Business ]
 published: true
 ---
 [BizDayGlobal](https://bizdayglobal.com) is the video podcast that celebrates business. The core belief of BizDayGlobal: When people do business with each other for mutual advantage, they are less likely to fight each other.
