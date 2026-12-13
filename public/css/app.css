@@ -895,6 +895,11 @@ article img.align-left {
     right: 0;
   }
 
+  /* Prevent any element from forcing horizontal scroll */
+  body {
+    overflow-x: hidden;
+  }
+
   /* Flatten More menu on mobile */
   .nav-more {
     display: contents;
