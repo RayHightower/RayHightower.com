@@ -655,7 +655,6 @@ article {
 .post img[align="right"],
 .page img[align="right"],
 article img[align="right"],
-.content img[align="right"],
 .post img.align-right,
 .page img.align-right,
 article img.align-right {
@@ -666,7 +665,6 @@ article img.align-right {
 .post img[align="left"],
 .page img[align="left"],
 article img[align="left"],
-.content img[align="left"],
 .post img.align-left,
 .page img.align-left,
 article img.align-left {
@@ -704,22 +702,6 @@ article img.align-left {
   flex: 1;
 }
 
-.featured-book-title {
-  font-size: clamp(1.7rem, 3vw, 2.2rem);
-  line-height: 1.2;
-  margin: 0 0 0.6rem;
-}
-
-.featured-book-availability {
-  font-size: 1.05rem;
-  color: #475569;
-  margin: 0 0 1.4rem;
-}
-
-.featured-book-ctas {
-  margin-top: 1.6rem;
-}
-
 /* ===== TAG CLOUD (homepage) ===== */
 .home-tags {
   padding: 3.5rem 1.25rem;
@@ -752,11 +734,9 @@ article img.align-left {
   padding: 0.35rem 0.7rem;
   border-radius: 4px;
   text-decoration: none;
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   border: 1px solid #5a5a5a;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  transition: background 0.15s ease, transform 0.1s ease, border-color 0.15s ease;
-  line-height: 1.3;
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .tag-cloud-item:hover {
@@ -764,33 +744,32 @@ article img.align-left {
   border-color: #14603c;
   color: #ffffff;
   text-decoration: none;
-  transform: translateY(-1px);
 }
 
 .tag-size-sm {
-  padding: 0.28rem 0.6rem;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.55rem;
 }
 
 .tag-size-md {
+  font-size: 0.95rem;
   padding: 0.35rem 0.7rem;
 }
 
 .tag-size-lg {
-  padding: 0.45rem 0.9rem;
-  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 0.45rem 0.85rem;
 }
 
-/* Post-level tags */
+/* Post tags */
 .post-tags {
-  margin: 0.6rem 0 1.4rem;
-  font-size: 0.9rem;
-  line-height: 1.6;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
 }
 
 .post-tags-label {
   color: #64748b;
-  margin-right: 0.4rem;
-  font-weight: 500;
+  margin-right: 0.35rem;
 }
 
 .post-tag {
@@ -903,6 +882,17 @@ article img.align-left {
 
   .header-inner {
     flex-wrap: wrap;
+    max-width: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  /* Force full-width header on mobile */
+  .site-header {
+    width: 100%;
+    max-width: none;
+    left: 0;
+    right: 0;
   }
 
   /* Flatten More menu on mobile */
