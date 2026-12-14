@@ -7,7 +7,7 @@ tags: [ Faith ]
 published: true
 ---
 
-The Ten Commandments, from the book of Exodus 20, King James Version. Further below, you will find an image of an ancient tablet where the commandments are written.
+The Ten Commandments, from the book of Exodus 20, King James Version. Further below, you will find an image of an ancient tablet listing the commandments.
 
 <style>
 .commandments-table {
