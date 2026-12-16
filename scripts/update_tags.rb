@@ -15,6 +15,7 @@ REPLACEMENTS = {
   'Jekyll'           => 'Software_Dev',
   'UX'               => 'Software_Dev',
   'Xcode'            => 'Software_Dev',
+  'Vim'              => 'Software_Dev',
   'Objective-C'      => 'macOS',
   'BeagleBone_Black' => 'BeagleBone',
   'Business'         => 'Capitalism'

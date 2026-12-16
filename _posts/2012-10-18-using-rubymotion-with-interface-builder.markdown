@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "Using RubyMotion With Xcode's Interface Builder"
+title: Using RubyMotion With Xcode's Interface Builder
 date: 2012-10-18 18:34
 comments: true
-tags: [iOS, RubyMotion, Xcode]
+tags:
+- RubyMotion
+- Software_Dev
+- iOS
 ---
 
 ### Executive Summary
