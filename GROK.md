@@ -13,7 +13,7 @@ Current work branch: reducetags
 - Selected nav items use #39FF14  
 - Hamburger at 700px. Logo shrinks at 1100px so text nav lasts longer  
 - Removed /archive page and _includes/archive_post.html  
-- Always confirm you are not looking at a stale cache or an outdated branch before analyzing or recommending changes. 
+- Remember the Stale Cache Protocol. Always confirm you are not looking at a stale cache or an outdated branch before expressing an opinion, analyzing or recommending changes. 
 - Prefer raw.githubusercontent.com URLs with the target branch, and cross-check recent commits.  
 
 ## Do not  
