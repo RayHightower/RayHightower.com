@@ -1,10 +1,13 @@
 ---
-layout: page
-title: The Ten Commandments
-comments: false
-sharing: false
-footer: false
+layout: post
+title:  The Ten Commandments
+date:   2026-12-14
+comments: true
+tags: [ Faith ]
+published: true
 ---
+
+The Ten Commandments, from the book of Exodus 20, King James Version. Scroll below the table and you will find an image of an ancient tablet listing the commandments.
 
 <style>
 .commandments-table {
@@ -91,3 +94,25 @@ footer: false
     <td>Exodus 20:17</td>
   </tr>
 </table>
+
+![Samaritan Decalogue](/images/samaritan_decalogue.jpg)
+
+### Image Info from Grok
+
+Grok provided the following information about the tablet image on December 14, 2026.
+
+This is the well-known marble tablet that Sotheby’s auctioned in New York on 18 December 2024 for $5.04 million (more than double its high estimate).
+
+**Language**  
+The inscription is in Paleo-Hebrew (an early Hebrew script used centuries before the square Aramaic-derived alphabet that later became standard). It is a Samaritan version of the Decalogue: it omits the usual third commandment (“Thou shalt not take the name of the LORD thy God in vain”) and substitutes a Samaritan-specific command to worship on Mount Gerizim.
+
+**Where it was discovered**  
+According to the story that accompanied the tablet, a local worker found it in 1913 during railway construction along the southern coastal plain of what is now Israel (near Yavne). The finder did not recognize its significance and used it for roughly thirty years as a threshold/paving stone in his courtyard, inscription face-up. In 1943 scholar Jacob Kaplan acquired it and identified it as a Samaritan Decalogue. There is no documented archaeological excavation record from 1913; the only evidence is the later oral account given to Kaplan.
+
+**Authenticity verification**  
+Scholars have not reached consensus, and the tablet’s authenticity remains disputed:
+
+- Sotheby’s and its specialists date it to the late Roman/Byzantine period (roughly 300–800 CE) on paleographic grounds (the form of the Paleo-Hebrew letters) and on the physical wear consistent with long use as a threshold stone. They also note that Paleo-Hebrew continued in Samaritan use long after Jews had switched to the square script.
+- Critics (including epigrapher Christopher Rollston of George Washington University and others) emphasize the complete absence of secure archaeological context or 1913 documentation. They note that the Middle Eastern antiquities market has a long history of forgeries, that origin stories are frequently invented, and that the precise combination of text and script cannot be independently verified without excavation data. Some have suggested the piece could be a modern or relatively recent fabrication.
+
+No scientific tests (radiocarbon, thermoluminescence, or detailed petrographic analysis published in a peer-reviewed venue) have been publicly reported that would settle the date. The high auction price reflects collector interest more than scholarly consensus. The anonymous buyer reportedly intended to donate it to an Israeli institution.

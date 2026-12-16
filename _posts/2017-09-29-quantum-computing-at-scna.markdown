@@ -3,7 +3,7 @@ layout: post
 title:  Quantum Computing at SCNA
 date:   2017-09-29
 comments: true
-tags: [ Community, Quantum ]
+tags: [ Community, HPC ]
 published: true
 ---
 

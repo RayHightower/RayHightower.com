@@ -4,7 +4,6 @@ title: MacBooks, Lasers, Art, & Science
 date: 2018-06-11
 comments: true
 tags:
-- Apple
 - macOS
 published: true
 ---

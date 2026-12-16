@@ -3,7 +3,8 @@ layout: post
 title: Pine64 Quick Start Guide (with Gotchas)
 date: 2016-04-04
 comments: true
-tags: []
+tags: [ Software_Dev ]
+# tags: [ Software_Dev ] Manually re-typed by RTH. What is going on here?
 published: true
 ---
 <img src="/images/pine64-desktop.png" align="center" alt="Pine64 desktop with WindyCityThings in the browser" title="Pine64 desktop with WindyCityThings in the browser">

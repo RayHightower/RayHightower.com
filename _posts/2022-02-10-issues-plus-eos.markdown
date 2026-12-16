@@ -3,7 +3,6 @@ layout: post
 title:  Issues + EOS
 date:   2022-02-10
 comments: true
-tagsOLD: [ Business, Leadership, Traction ]
 tags: [ Business, Leadership, Traction ]
 published: true
 ---

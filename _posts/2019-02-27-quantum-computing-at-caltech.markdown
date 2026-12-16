@@ -3,7 +3,7 @@ layout: post
 title:  Quantum Computing at Caltech
 date:   2019-02-27
 comments: true
-tags: [ Business, Quantum ]
+tags: [ Business, HPC ]
 published: true
 ---
 
