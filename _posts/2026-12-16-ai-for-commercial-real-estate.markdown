@@ -11,7 +11,7 @@ published: true
 
 For the [ROIClear](https://ROIClear.com) team, AI is a time-saver and force multiplier. Tasks that took months to perform in the past can now be completed in hours. Here are a few examples.
 
-* [RayHightower.com](https://RayHightower.com) was built using Octopress, Ruby, and Jekyll many years ago. MoMonths of modifications, repeated several times over the decades. For our most recent modifications, we combined Grok with our historical knowledge of Ruby, JavaScript, and other tools. Upgrade time: Just a few hours. Knowing the internal architecture of this Jekyll-powered site enables us to prompt Grok in a granular fashion.
+* [RayHightower.com](https://RayHightower.com) was built using Octopress, Ruby, and Jekyll many years ago. Months of modifications, repeated several times over the decades. For our most recent modifications, we combined Grok with our historical knowledge of Ruby, JavaScript, and other tools. Upgrade time: Just a few hours. Knowing the internal architecture of this Jekyll-powered site enables us to prompt Grok in a granular fashion.
 
 * [ROIClear.com](https://ROIClear.com) is much younger and simpler than RayHightower.com. Grok built the animation using photos from our library. The text is from the original site.
 
