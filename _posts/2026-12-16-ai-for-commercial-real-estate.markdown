@@ -21,7 +21,7 @@ Hours, not months.
 
 ### Next: RayHightower.AI
 
-Having a tech background is a true blessing for any project that blends IT and real estate. We're building on that blend, building on that background. Stay tuned for more AI-driven ideas, launched through the [RayHightower.AI](https://RayHightower.ai) entity.
+Next step: [Blending AI with commercial real estate](https://RayHightower.AI). We're building on that blend, building on that background. Stay tuned for more AI-driven results, launched through the [RayHightower.AI](https://RayHightower.ai) entity.
 
 Stay tuned!
 
