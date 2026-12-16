@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  AI for Commercial Real Estate
-date:   2026-12-15
+date:   2026-12-16
 comments: true
 tags: [ AI, Real_Estate ]
 published: true
