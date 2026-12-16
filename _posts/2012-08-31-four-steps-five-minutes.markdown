@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "Four Steps. Five Minutes."
+title: Four Steps. Five Minutes.
 date: 2012-08-31 15:04
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
+
 Nine out of ten startups fail in the first year. Why? More important, what can we do to improve the odds? Entrepreneur Steve Blank might have an answer, expressed in his book _The Four Steps to the Epiphany_. Key points from the book are summarized in this 5-minute video.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/uIYUTKP1pl8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

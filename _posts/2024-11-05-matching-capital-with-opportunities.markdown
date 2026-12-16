@@ -1,11 +1,13 @@
 ---
 layout: post
-title:  Matching Capital With Opportunities
-date:   2024-11-05
+title: Matching Capital With Opportunities
+date: 2024-11-05
 comments: true
-tags: [ Business, Capitalism ]
+tags:
+- Capitalism
 published: true
 ---
+
 <div class="video-container"> 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/XBOSUU-E5z8?si=gFPBkObxfgqCcN4i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>

@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  Inspired By Success
-date:   2022-05-16
+title: Inspired By Success
+date: 2022-05-16
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
+
 <img src="/images/restoration_hardware_restaurant_nashville.jpg" align="center" width="600" padding="10" alt="Restoration Hardware in Nashville, TN" title="Restoration Hardware in Nashville, TN" />
 
 It is exciting to be inspired by success. Whenever I notice a business executing well, I ask myself this question: “How can I emulate this level of excellence within [Bridgetown Partners](https://bridgetownpartners.com)?" 

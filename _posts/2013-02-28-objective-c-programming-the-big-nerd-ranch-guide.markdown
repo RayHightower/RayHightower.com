@@ -1,9 +1,14 @@
 ---
 layout: post
-title: "Objective-C Programming: The Big Nerd Ranch Guide"
+title: 'Objective-C Programming: The Big Nerd Ranch Guide'
 date: 2013-02-28 15:52
 comments: true
-tags: [Education, Objective-C, RubyMotion, Xcode, iOS]
+tags:
+- Education
+- RubyMotion
+- Xcode
+- iOS
+- macOS
 ---
 
 <img src="/images/objective-c-big-nerd.png" align="right" width="250" height="357" alt="Objective-C Programming - The Big Nerd Ranch Guide" title="Objective-C Programming - The Big Nerd Ranch Guide">

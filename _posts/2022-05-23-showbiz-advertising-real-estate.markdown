@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Showbiz, Advertising, &amp; Real Estate
-date:   2022-05-23
+title: Showbiz, Advertising, &amp; Real Estate
+date: 2022-05-23
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
 

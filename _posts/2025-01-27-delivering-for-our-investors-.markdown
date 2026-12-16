@@ -1,10 +1,11 @@
 ---
 layout: post
-title:  Delivering for Our Investors
-
-date:   2025-01-27
+title: Delivering for Our Investors
+date: 2025-01-27
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
 

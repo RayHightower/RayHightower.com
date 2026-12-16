@@ -1,9 +1,13 @@
 ---
 layout: post
-title: "Wrestling With IoT"
-date: 2015-12-02 14:03:11 -0500
+title: Wrestling With IoT
+date: 2015-12-02 14:03:11.000000000 -05:00
 comments: true
-tags: [ Business, IoT, OpenROV, Parallella ]
+tags:
+- Capitalism
+- IoT
+- OpenROV
+- Parallella
 published: true
 ---
 

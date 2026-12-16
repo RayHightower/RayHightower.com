@@ -5,9 +5,10 @@ date: 2016-01-18 09:03:11.000000000 -05:00
 comments: true
 tags:
 - Education
-- Jekyll
+- Software_Dev
 published: true
 ---
+
 <img src="/images/firefox-logo.png" align="right" style="margin-left:1em;">
 
 The search function on this blog is powered by [lunr.js](/blog/2016/01/04/how-to-make-lunrjs-jekyll-work-together/). This post was inspired by a search question in the blog comments:

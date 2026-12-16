@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  Chicago Industrial Arts & Design Center
-date:   2016-03-17
+title: Chicago Industrial Arts & Design Center
+date: 2016-03-17
 comments: true
-tags: [ Business, Community, Education ]
+tags:
+- Capitalism
+- Community
+- Education
 published: true
 ---
 

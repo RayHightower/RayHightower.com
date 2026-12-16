@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Make Big Plans
-date:   2019-11-04
+title: Make Big Plans
+date: 2019-11-04
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

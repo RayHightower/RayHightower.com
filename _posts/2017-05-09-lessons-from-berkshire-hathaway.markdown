@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Lessons from Berkshire Hathaway
-date:   2017-05-09
+title: Lessons from Berkshire Hathaway
+date: 2017-05-09
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
 

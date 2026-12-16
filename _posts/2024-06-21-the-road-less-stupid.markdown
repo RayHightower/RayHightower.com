@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  The Road Less Stupid
-date:   2024-06-21
+title: The Road Less Stupid
+date: 2024-06-21
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

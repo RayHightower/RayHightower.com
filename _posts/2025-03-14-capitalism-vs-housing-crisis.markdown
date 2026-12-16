@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  Capitalism vs Housing Crisis
-date:   2025-03-14
+title: Capitalism vs Housing Crisis
+date: 2025-03-14
 comments: true
-tags: [ Business, Capitalism, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
- 
+
 <div class="video-container">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Nw98PQfM28M?si=06gI0TeSYvj8brsl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>

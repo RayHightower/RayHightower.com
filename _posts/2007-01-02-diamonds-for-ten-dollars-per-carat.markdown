@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "Diamonds for Ten Dollars Per Carat"
+title: Diamonds for Ten Dollars Per Carat
 date: 2007-01-02 00:55
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
+
 _Blogger's Note from Feb2013: This article was originally posted on the [WisdomGroup](http://wisdomgroup.com) blog in Jan2007. In hindsight, my predicted timeline was too aggressive. However, the rest of the post remains sound._
 
 >If Woolworth's sold diamond rings, you'd have a million of 'em baby!<br/> ~Fats Waller, Piano composer/performer, circa 1915

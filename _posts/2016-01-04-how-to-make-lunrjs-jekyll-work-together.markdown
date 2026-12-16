@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "How to Make Lunr.js and Jekyll Work Together (with Gotchas)"
-date: 2016-01-04 04:03:11 -0500
+title: How to Make Lunr.js and Jekyll Work Together (with Gotchas)
+date: 2016-01-04 04:03:11.000000000 -05:00
 comments: true
-tags: [ Education, Git, Jekyll, Lunr.js ]
+tags:
+- Education
+- Git
+- Software_Dev
 published: true
 ---
 

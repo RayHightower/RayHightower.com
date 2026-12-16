@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  MedCity INVEST 2017
-date:   2017-05-22
+title: MedCity INVEST 2017
+date: 2017-05-22
 comments: true
-tags: [ Health, Business ]
+tags:
+- Capitalism
+- Health
 published: true
 ---
+
 <img style="margin-left:20px" src="/images/medcity_invest.jpg" width="220" align="right">
 
 >We don't have years, anymore, to make a decision. We have months. Or in some cases, weeks.<br/>&nbsp;<br/>~ Bruce Brandes, CEO of <a href="http://lucro.com/">Lucro</a>

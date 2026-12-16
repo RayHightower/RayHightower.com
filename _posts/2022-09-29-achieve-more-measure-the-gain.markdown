@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  To Achieve More, Measure the Gain
-date:   2022-09-29
+title: To Achieve More, Measure the Gain
+date: 2022-09-29
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
 

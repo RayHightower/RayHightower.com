@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Technology in a Flat World
-date:   2017-03-13
+title: Technology in a Flat World
+date: 2017-03-13
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

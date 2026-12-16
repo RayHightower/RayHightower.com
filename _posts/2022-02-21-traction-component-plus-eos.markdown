@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  The Traction Component + EOS
-date:   2022-02-21
+title: The Traction Component + EOS
+date: 2022-02-21
 comments: true
-tags: [ Business, Leadership, Traction ]
+tags:
+- Capitalism
+- Leadership
+- Traction
 published: true
 ---
 

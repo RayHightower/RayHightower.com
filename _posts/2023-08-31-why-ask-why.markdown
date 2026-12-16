@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  Why Ask Why?
-date:   2023-08-31
+title: Why Ask Why?
+date: 2023-08-31
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
+
 <div class="video-container">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/1QVYlmz8SSI?si=rLmtXy9ebidxkuis" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>

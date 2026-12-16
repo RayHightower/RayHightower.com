@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Recovery
-date:   2024-08-31
+title: Recovery
+date: 2024-08-31
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

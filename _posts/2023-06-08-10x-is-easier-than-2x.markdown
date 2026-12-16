@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  10x Is Easier Than 2x
-date:   2023-06-08
+title: 10x Is Easier Than 2x
+date: 2023-06-08
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
 

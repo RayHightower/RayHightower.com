@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Hustlepreneur Video Series
-date:   2017-01-07
+title: Hustlepreneur Video Series
+date: 2017-01-07
 comments: true
-tags: [ Business, Community ]
+tags:
+- Capitalism
+- Community
 published: true
 ---
 

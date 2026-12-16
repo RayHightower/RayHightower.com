@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "GMail Growing Pains"
+title: GMail Growing Pains
 date: 2008-10-17 00:22
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
+
 _Note: This article was originally posted on the [WisdomGroup](http://wisdomgroup.com) blog._
 
 WisdomGroup is both a proponent and a [user of GMail](/blog/2007/12/10/gmail-vs-microsoft-exchange/). Of course, the service is not perfect, as proven during yesterday's GMail outage. "It's only affecting a small number of users" is hardly consolation when you're one of the affected users.

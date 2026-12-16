@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Saying Yes
-date:   2023-10-31
+title: Saying Yes
+date: 2023-10-31
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
 

@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  Process + EOS&#58; The ROIClear Way
-date:   2022-02-15
+title: Process + EOS&#58; The ROIClear Way
+date: 2022-02-15
 comments: true
-tags: [ Business, Leadership, Traction ]
+tags:
+- Capitalism
+- Leadership
+- Traction
 published: true
 ---
 

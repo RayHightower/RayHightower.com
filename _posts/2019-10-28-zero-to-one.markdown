@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  Zero to One
-date:   2019-10-28
-
+title: Zero to One
+date: 2019-10-28
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
+
 <img style="margin-left:20px" src="/images/zero_to_one_peter_thiel.jpg" width="150" align="right" alt="Zero to One by Peter Thiel" title="Zero to One by Peter Thiel" />
 
 >What important truth do very few people agree with you on?

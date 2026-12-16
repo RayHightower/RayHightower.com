@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Jekyll: ChicagoRuby Hack Night"
-date: 2015-11-11 14:03:11 -0500
+title: 'Jekyll: ChicagoRuby Hack Night'
+date: 2015-11-11 14:03:11.000000000 -05:00
 comments: true
-tags: [ Community, Jekyll ]
+tags:
+- Community
+- Software_Dev
 published: true
 ---
 

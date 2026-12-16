@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Celebrating Capitalism
-date:   2024-08-09
+title: Celebrating Capitalism
+date: 2024-08-09
 comments: true
-tags: [ Business, Capitalism ]
+tags:
+- Capitalism
 published: true
 ---
 

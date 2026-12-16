@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "Challenges Make Us Stronger"
+title: Challenges Make Us Stronger
 date: 2013-03-25 09:37
 comments: true
-tags: [Business, Education]
+tags:
+- Capitalism
+- Education
 published: true
 ---
+
 <img src="/images/moth.png" width="300" height="215" align="right" style="margin-left:10px;" title="Emperor moth photo by Dean Morley" alt="Emperor moth photo by Dean Morley">
 A man found a cocoon of an emperor moth. He took it home so that he could watch the moth come out of the cocoon. On the day a small opening appeared, he sat and watched the moth for several hours as the moth struggled to force its body through that little hole. 
 

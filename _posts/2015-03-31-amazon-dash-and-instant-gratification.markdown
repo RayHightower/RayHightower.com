@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Amazon Dash and Instant Gratification"
-date: 2015-03-31 15:44:37 -0500
+title: Amazon Dash and Instant Gratification
+date: 2015-03-31 15:44:37.000000000 -05:00
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 ---
 
 The [Amazon Dash Button](https://www.amazon.com/oc/dash-button) is for customers who crave instant gratification. We might think of Dash as a brilliant blend of the Staples Easy Button, WiFi, and Amazon's existing database of credit card numbers.

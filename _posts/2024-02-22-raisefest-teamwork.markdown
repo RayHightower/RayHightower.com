@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  RaiseFest + Teamwork
-date:   2024-02-22
+title: RaiseFest + Teamwork
+date: 2024-02-22
 comments: true
-tags: [ Business, Capitalism, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
 

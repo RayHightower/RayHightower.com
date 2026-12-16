@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Nvidia GPU Technology Conference 2019
-date:   2019-03-28
+title: Nvidia GPU Technology Conference 2019
+date: 2019-03-28
 comments: true
-tags: [ GPU, Business ]
+tags:
+- Capitalism
+- GPU
 published: true
 ---
 

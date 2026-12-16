@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Getting Down Is Mandatory"
+title: Getting Down Is Mandatory
 date: 2012-08-26 16:55
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
 
 <img style="margin-left:20px" src="/images/climber.jpg" alt="No Shortcuts to the Top by Ed Viesturs" align="right">

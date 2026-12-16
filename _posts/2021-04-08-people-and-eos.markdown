@@ -1,12 +1,15 @@
 ---
 layout: post
-title:  People + EOS
-date:   2021-04-08
+title: People + EOS
+date: 2021-04-08
 comments: true
-tags: [ Business, Leadership, Traction ]
+tags:
+- Capitalism
+- Leadership
+- Traction
 published: true
 ---
- 
+
 One thing I admire about the book [Traction](/blog/2021/02/15/traction-entrepreneurial-operating-system-eos/): The author borrows business concepts from other books, while giving generous credit to each source. For example:
 
 * The idea of getting the right people in the right seats comes from the book [Good to Great](/blog/2015/05/22/building-a-great-company/) by Jim Collins. 

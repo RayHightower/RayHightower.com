@@ -1,13 +1,13 @@
 ---
 layout: post
-title:  Why RaiseFest?
-
-date:   2025-02-25
+title: Why RaiseFest?
+date: 2025-02-25
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
- 
+
 <img src="/images/RaiseFest2025_collage.jpg" width="600" alt="RaiseFest 2025 - RayHightower.com" title="RaiseFest 2025 - RayHightower.com" />   
 
 

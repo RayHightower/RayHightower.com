@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Berkshire Hathaway's 50th"
-date: 2015-05-06 18:41:03 -0500
+title: Berkshire Hathaway's 50th
+date: 2015-05-06 18:41:03.000000000 -05:00
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 ---
 
 >Hi, I'm Warren. He's Charlie. He can hear, I can see. We work well together.

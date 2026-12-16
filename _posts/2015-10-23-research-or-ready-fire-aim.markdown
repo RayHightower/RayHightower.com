@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Research, or Ready-Fire-Aim?"
-date: 2015-10-23 14:03:11 -0500
+title: Research, or Ready-Fire-Aim?
+date: 2015-10-23 14:03:11.000000000 -05:00
 comments: true
-tags: [ Business, Education ]
+tags:
+- Capitalism
+- Education
 published: true
 ---
 

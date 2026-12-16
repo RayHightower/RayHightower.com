@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Capitalism vs Socialism
-date:   2025-03-29
+title: Capitalism vs Socialism
+date: 2025-03-29
 comments: true
-tags: [ Business, Capitalism, Finance ]
+tags:
+- Capitalism
+- Finance
 published: true
 ---
 

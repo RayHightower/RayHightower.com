@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Strike While the Iron is Hot
-date:   2025-09-01
+title: Strike While the Iron is Hot
+date: 2025-09-01
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
 

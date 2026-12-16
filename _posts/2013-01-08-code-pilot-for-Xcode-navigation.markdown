@@ -1,10 +1,14 @@
 ---
 layout: post
-title: "Code Pilot for Xcode Navigation"
+title: Code Pilot for Xcode Navigation
 date: 2013-01-08 10:54
 comments: true
-tags: [iOS, Objective-C, Xcode]
+tags:
+- Xcode
+- iOS
+- macOS
 ---
+
 [Code Pilot](http://codepilot.cc) is a free tool that lets developers navigate quickly between files in Xcode. I was introduced to the tool yesterday by Don Bora, instructor of the Mobile Makers [iOS Accelerated](http://mobilemakers.co/) course that I'm currently taking.
 
 ### Starting Code Pilot

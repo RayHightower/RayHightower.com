@@ -1,9 +1,15 @@
 ---
 layout: post
-title: "OpenROV Assembly Challenges"
+title: OpenROV Assembly Challenges
 date: 2014-08-19 16:44
 comments: true
-tags: [ BeagleBone_Black, Community, IoT, Linux, Node.js, OpenROV ]
+tags:
+- BeagleBone
+- Community
+- IoT
+- Linux
+- Node.js
+- OpenROV
 ---
 
 {% include image.html img="/images/openrov_rth.jpg" caption="OpenROV fully assembled." %}

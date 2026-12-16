@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "Age vs. Ability"
+title: Age vs. Ability
 date: 2013-08-05 06:34
 comments: true
-tags: [ Business, Education ]
+tags:
+- Capitalism
+- Education
 ---
+
 {% include image.html img="/images/Benjamin-Franklin.jpg" title="Benjamin Franklin: Statesman & Scientist" caption="Benjamin Franklin: Statesman & Scientist" align="right" %} 
 
 Age has little to do with ability. Every profession has examples of people who achieve goals even though others consider them _too young_ or _too old_. People who excel in the face of stereotypes are exciting to watch.

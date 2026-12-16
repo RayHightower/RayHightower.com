@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Clear Innovation"
+title: Clear Innovation
 date: 2012-10-06 22:47
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
 
 <img src="/images/corning_craft_innovation.jpg" width = "150" align = "right" alt="Corning and the Craft of Innovation - Graham Shuldiner" title="Corning and the Craft of Innovation - Graham Shuldiner">

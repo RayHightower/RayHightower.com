@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "GMail vs Microsoft Exchange"
+title: GMail vs Microsoft Exchange
 date: 2007-12-10 23:50
 comments: true
-tags: [Business]
+tags:
+- Capitalism
 ---
+
 _Note: This article was originally posted on the [WisdomGroup](http://wisdomgroup.com) blog._
 
 When [Arizona State University](http://asu.edu/news/stories/200610/20061010_asugmail.htm) shifted 65,000 users from their in-house email system to GMail, support calls went down and savings went up. The move saves the University $400,000 per year. Does it still make sense to have an in-house email server?

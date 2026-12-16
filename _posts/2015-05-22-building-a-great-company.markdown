@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "Building a Great Company"
-date: 2015-05-22 11:34:16 -0500
+title: Building a Great Company
+date: 2015-05-22 11:34:16.000000000 -05:00
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 ---
+
 {% include image.html img="/images/good_to_great_blackbox.png" caption="What happens inside the black box?" %}
 
 Good is the enemy of great. If a company faces dire circumstances, managers must change because the alternative is death. But if circumstances are good (or even _okay_) managers can coast along indefinitely. A good company can be lulled into a state of complacency instead of achieving greatness.

@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  Vision + EOS
-date:   2021-03-08
+title: Vision + EOS
+date: 2021-03-08
 comments: true
-tags: [ Business, Leadership, Traction ]
+tags:
+- Capitalism
+- Leadership
+- Traction
 published: true
 ---
 

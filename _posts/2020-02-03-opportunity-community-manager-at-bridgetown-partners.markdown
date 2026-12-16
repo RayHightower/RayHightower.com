@@ -3,9 +3,12 @@ layout: post
 title: Opportunity&colon; Community Manager at Bridgetown Partners
 date: 2020-02-03
 comments: true
-tags: [ Business, Community ]
+tags:
+- Capitalism
+- Community
 published: true
 ---
+
 <img style="margin-right:20px" src="/images/community.svg" align="right" width="150" alt="Community Manager at Bridgetown Partners, LLC" title="Community Manager at Bridgetown Partners, LLC" />
 
 >Do you want to spend the rest of your life selling sugared water, or do you want to come with me and change the world?<br/>&nbsp;&nbsp;&nbsp;~Steve Jobs

@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Huaqiangbei in Shenzhen, China
-date:   2017-11-27
+title: Huaqiangbei in Shenzhen, China
+date: 2017-11-27
 comments: true
-tags: [ Business, IoT ]
+tags:
+- Capitalism
+- IoT
 published: true
 ---
 

@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Forming, Storming, Norming, Performing
-date:   2023-11-08
+title: Forming, Storming, Norming, Performing
+date: 2023-11-08
 comments: true
-tags: [ Business, Leadership ]
+tags:
+- Capitalism
+- Leadership
 published: true
 ---
 

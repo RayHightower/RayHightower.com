@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Listening to Customers
-date:   2024-10-31
+title: Listening to Customers
+date: 2024-10-31
 comments: true
-tags: [ Business, Real_Estate ]
+tags:
+- Capitalism
+- Real_Estate
 published: true
 ---
 

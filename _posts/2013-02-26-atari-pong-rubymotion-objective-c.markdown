@@ -1,11 +1,17 @@
 ---
 layout: post
-title: "Atari's Pong, Built With RubyMotion"
+title: Atari's Pong, Built With RubyMotion
 date: 2013-02-26 10:35
 comments: true
-tags: [Education, Objective-C, Ruby, RubyMotion, iOS]
+tags:
+- Education
+- Ruby
+- RubyMotion
+- iOS
+- macOS
 published: true
 ---
+
 <img src="/images/pong-rubymotion-objective-c.png" width="300" height="160" alt="Atari's Pong in RubyMotion and Objective-C" title="Atari's Pong in RubyMotion and Objective-C" align="right">
 [Atari's Pong](http://en.wikipedia.org/wiki/Pong) is a classic video arcade game from the 1970s. Seeing Pong always gives me childhood flashbacks.
 

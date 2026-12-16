@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "Muhammad Ali and the Hightower Brothers"
-date: 2015-05-20 12:40:23 -0500
+title: Muhammad Ali and the Hightower Brothers
+date: 2015-05-20 12:40:23.000000000 -05:00
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 ---
+
 {% include image.html img="/images/muhammad_ali_hightower_brothers.jpg" caption="Muhammad Ali and the Hightower Brothers, circa 1972." %}
 
 These photos were taken in 1972 or '73 with an old Polaroid camera. During a family road trip, my parents arranged a visit to [Muhammad Ali](http://muhammadali.com/)’s training camp in Deer Lake, Pennsylvania. Dad was a big boxing fan. Mom... tolerated the three males in our household.

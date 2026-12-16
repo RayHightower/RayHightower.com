@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  8th Light Acquires WisdomGroup
-date:   2016-09-12
+title: 8th Light Acquires WisdomGroup
+date: 2016-09-12
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
+
 <img src="/images/8th-Light-200.png" width="200" align="right" style="margin-left:10px;" alt="8th Light Logo" title="8th Light Logo">
 
 >We’re gonna need a bigger boat.<br/>&nbsp;<br/>~Police Chief in the movie Jaws

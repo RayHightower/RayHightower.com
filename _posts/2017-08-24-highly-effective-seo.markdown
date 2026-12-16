@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Highly Effective SEO
-date:   2017-08-24
+title: Highly Effective SEO
+date: 2017-08-24
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

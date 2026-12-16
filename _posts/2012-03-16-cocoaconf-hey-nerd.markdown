@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "CocoaConf: Hey Nerd!"
+title: 'CocoaConf: Hey Nerd!'
 date: 2012-03-16 17:30
 comments: true
-tags: [ Education, iOS, Objective-C ]
+tags:
+- Education
+- iOS
+- macOS
 ---
 
 {% include image.html img="/images/cocoaconf-mug.png" %} 

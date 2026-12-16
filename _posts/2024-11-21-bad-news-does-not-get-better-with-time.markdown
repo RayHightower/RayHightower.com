@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Bad News Does Not Get Better With Time
-date:   2024-11-21
+title: Bad News Does Not Get Better With Time
+date: 2024-11-21
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

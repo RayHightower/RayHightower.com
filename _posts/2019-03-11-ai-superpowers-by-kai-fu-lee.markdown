@@ -1,10 +1,11 @@
 ---
 layout: post
-title:  AI Superpowers by Kai-Fu Lee
-
-date:   2019-03-11
+title: AI Superpowers by Kai-Fu Lee
+date: 2019-03-11
 comments: true
-tags: [ AI, Business ]
+tags:
+- AI
+- Capitalism
 published: true
 ---
 

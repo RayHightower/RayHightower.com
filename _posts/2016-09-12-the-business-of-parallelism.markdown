@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  The Business of Parallelism
-date:   2016-09-12
+title: The Business of Parallelism
+date: 2016-09-12
 comments: true
-tags: [ Business, Parallella, Raspberry_Pi ]
+tags:
+- Capitalism
+- Parallella
+- Raspberry_Pi
 published: true
 ---
 

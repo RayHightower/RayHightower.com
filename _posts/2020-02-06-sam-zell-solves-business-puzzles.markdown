@@ -1,11 +1,14 @@
 ---
 layout: post
-title:  Sam Zell Solves Business Puzzles
-date:   2020-02-06
+title: Sam Zell Solves Business Puzzles
+date: 2020-02-06
 comments: true
-tags: [ Business, Real_Estate ]
+tags:
+- Capitalism
+- Real_Estate
 published: true
 ---
+
 <img style="margin-left:20px" src="/images/sam_zell_am_i_being_too_subtle.jpg" width="150" align="right" alt="Sam Zell - Am I Being Too Subtle" title="Sam Zell - Am I Being Too Subtle" /> 
  
 >Business is not a battle to be waged. It's a puzzle to be solved.<br/>&nbsp;<br/>~Sam Zell

@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  Data + EOS
-date:   2022-02-04
+title: Data + EOS
+date: 2022-02-04
 comments: true
-tags: [ Business, Leadership, Traction ]
+tags:
+- Capitalism
+- Leadership
+- Traction
 published: true
 ---
 

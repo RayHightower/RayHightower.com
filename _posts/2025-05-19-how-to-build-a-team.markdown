@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  How to Build a Team
-date:   2025-05-19
+title: How to Build a Team
+date: 2025-05-19
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

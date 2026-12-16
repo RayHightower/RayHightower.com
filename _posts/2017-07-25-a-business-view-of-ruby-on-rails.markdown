@@ -1,9 +1,13 @@
 ---
 layout: post
-title:  A Business View of Ruby on Rails
-date:   2017-07-25
+title: A Business View of Ruby on Rails
+date: 2017-07-25
 comments: true
-tags: [ Business, Rails, Ruby, WindyCityRails ]
+tags:
+- Capitalism
+- Rails
+- Ruby
+- WindyCityRails
 published: true
 ---
 

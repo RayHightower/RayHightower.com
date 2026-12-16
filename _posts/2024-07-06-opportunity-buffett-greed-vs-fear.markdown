@@ -1,9 +1,10 @@
 ---
 layout: post
-title:  Warren Buffett on Greed vs Fear
-date:   2024-07-06
+title: Warren Buffett on Greed vs Fear
+date: 2024-07-06
 comments: true
-tags: [ Business ]
+tags:
+- Capitalism
 published: true
 ---
 

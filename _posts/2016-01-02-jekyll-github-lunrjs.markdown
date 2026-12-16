@@ -1,9 +1,13 @@
 ---
 layout: post
-title: "Jekyll + GitHub + Lunr.js"
-date: 2016-01-02 04:03:11 -0500
+title: Jekyll + GitHub + Lunr.js
+date: 2016-01-02 04:03:11.000000000 -05:00
 comments: true
-tags: [ Community, Education, Git, Lunr.js ]
+tags:
+- Community
+- Education
+- Git
+- Software_Dev
 published: true
 ---
 

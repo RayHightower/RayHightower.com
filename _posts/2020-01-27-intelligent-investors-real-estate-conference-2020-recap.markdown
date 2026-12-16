@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  IIREC 2020 - Recap
-date:   2020-01-27
+title: IIREC 2020 - Recap
+date: 2020-01-27
 comments: true
-tags: [ Business, Investment ]
+tags:
+- Capitalism
+- Investment
 published: true
 ---
- 
+
 <img src="/images/iirec_logo_2020.png" width="600" alt="Intelligent Investors Real Estate Conference 2020 - Los Angeles, CA, USA" title="Intelligent Investors Real Estate Conference 2020 - Los Angeles, CA, USA">
 
 One reason to attend conferences: To discover trends while we still have time to be on the cutting edge. Over 400 trend-spotters gathered in downtown Los Angeles for this weekend's [Intelligent Investors Real Estate Conference](https://www.intelligentinvestors2020.com/). This post offers a snap-shot of the event.

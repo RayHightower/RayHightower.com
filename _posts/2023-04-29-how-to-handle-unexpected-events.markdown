@@ -1,12 +1,15 @@
 ---
 layout: post
-title:  How to Handle Unexpected Events
-date:   2023-04-29
+title: How to Handle Unexpected Events
+date: 2023-04-29
 comments: true
-tags: [ Business, Leadership, Real_Estate ]
+tags:
+- Capitalism
+- Leadership
+- Real_Estate
 published: true
 ---
- 
+
 Here's a test of business leadership: How does the team handle unexpected events?
 
 One of our properties in Nashville, Tennessee caught fire on last week. This is a 145-unit property with multiple buildings spread over a large plot of land. One building is completely gone.
