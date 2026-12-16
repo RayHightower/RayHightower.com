@@ -2,7 +2,7 @@
 
 Live site: https://rayhightower.com  
 Repo: https://github.com/RayHightower/RayHightower.com  
-Current work branch: reducetags  
+Current work branch: Grok should ask for this at the start of each iteration.
 
 ## Do  
 - Remember the Stale Cache Protocol. Always confirm you are looking at a fresh (not stale) cache or an outdated branch before expressing an opinion, analyzing, or recommending changes. 
