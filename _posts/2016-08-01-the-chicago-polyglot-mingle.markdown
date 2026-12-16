@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  The Chicago Polyglot Mingle
-date:   2016-08-01
+title: The Chicago Polyglot Mingle
+date: 2016-08-01
 comments: true
-tags: [ Software_Dev ]
+tags:
+- ChicagoRuby
+- Software_Dev
 published: true
 ---
- 
+
 Members of Chicago's Python (<a href="http://chipy.org">ChiPy</a>), Java (<a href="http://cjug.org">CJUG</a>), and Ruby (<a href="http://chicagoruby.org">ChicagoRuby</a>) communities launched [The Chicago Polyglot Mingle](http://chicagopolyglot.com) on July 28, 2016. Purpose: To bring Chicago's software development community together for an evening of networking and socializing. Here's a 3-minute recap.
 
 <div class="video-container">

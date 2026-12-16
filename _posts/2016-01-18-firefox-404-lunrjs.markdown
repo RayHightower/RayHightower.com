@@ -4,6 +4,7 @@ title: Firefox, 404, and lunr.js
 date: 2016-01-18 09:03:11.000000000 -05:00
 comments: true
 tags:
+- ChicagoRuby
 - Education
 - Software_Dev
 published: true

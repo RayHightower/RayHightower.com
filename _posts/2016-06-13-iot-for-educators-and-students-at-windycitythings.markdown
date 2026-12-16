@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  IoT for Educators and Students
-date:   2016-06-13
+title: IoT for Educators and Students
+date: 2016-06-13
 comments: true
-tags: [ Community, IoT ]
+tags:
+- ChicagoRuby
+- Community
+- IoT
 published: true
 ---
 

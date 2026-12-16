@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "How to Grow a User Group"
+title: How to Grow a User Group
 date: 2014-05-30 17:34
 comments: true
-tags: [ Community, Education ]
+tags:
+- ChicagoRuby
+- Community
+- Education
 ---
 
 <img src="/images/user_group_bw.jpg" width="600" alt="user group meeting">

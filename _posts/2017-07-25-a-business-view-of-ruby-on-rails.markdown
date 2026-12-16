@@ -5,6 +5,7 @@ date: 2017-07-25
 comments: true
 tags:
 - Capitalism
+- ChicagoRuby
 - Rails
 - Ruby
 - WindyCityRails

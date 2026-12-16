@@ -5,6 +5,7 @@ date: 2015-12-02 14:03:11.000000000 -05:00
 comments: true
 tags:
 - Capitalism
+- ChicagoRuby
 - IoT
 - OpenROV
 - Parallella

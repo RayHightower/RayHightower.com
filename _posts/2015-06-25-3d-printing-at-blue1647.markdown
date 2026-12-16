@@ -1,11 +1,15 @@
 ---
 layout: post
-title: "3D Printing at BLUE1647"
-date: 2015-06-25 17:11:35 -0500
+title: 3D Printing at BLUE1647
+date: 2015-06-25 17:11:35.000000000 -05:00
 comments: true
-tags: [ IoT, Parallella ]
+tags:
+- ChicagoRuby
+- IoT
+- Parallella
 published: true
 ---
+
 {% include image.html img="/images/parallella_3d_print_blue1647.jpg" caption="Parallella with a 3D-printed case." %}
 
 Every visit to [BLUE1647](http://blue1647.com) is full of pleasant surprises. There’s new equipment, a new opportunity to learn new technology, new people to learn from, or all of the above.

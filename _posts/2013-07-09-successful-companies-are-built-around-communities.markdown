@@ -5,6 +5,7 @@ date: 2013-07-09 23:52
 comments: true
 tags:
 - Capitalism
+- ChicagoRuby
 published: true
 ---
 

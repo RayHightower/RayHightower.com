@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "When \"@\" is a Tweet's First Character"
-date: 2015-08-28 15:59:01 -0500
+title: When "@" is a Tweet's First Character
+date: 2015-08-28 15:59:01.000000000 -05:00
 comments: true
-tags: [ Community ]
+tags:
+- ChicagoRuby
+- Community
 ---
+
 <img style="margin-left:20px" src="/images/at_sign.png" align="right">
 
 Something we should know about putting an "@" in the first character position on Twitter...

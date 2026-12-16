@@ -4,6 +4,7 @@ title: Jekyll + GitHub + Lunr.js
 date: 2016-01-02 04:03:11.000000000 -05:00
 comments: true
 tags:
+- ChicagoRuby
 - Community
 - Education
 - Git

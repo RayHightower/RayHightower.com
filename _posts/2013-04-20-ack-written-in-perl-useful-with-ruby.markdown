@@ -4,6 +4,7 @@ title: 'Ack 2.0: Written in Perl, Useful With Ruby'
 date: 2013-04-20 17:12
 comments: true
 tags:
+- ChicagoRuby
 - Education
 - Linux
 - Rails
