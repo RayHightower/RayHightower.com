@@ -3,7 +3,9 @@ layout: post
 title: ":TOhtml - Using Vim Code Snippets in Keynote Presentations"
 date: 2013-10-31 16:13
 comments: true
-tags: [Education, Vim]
+tags:
+- Education
+- Software_Dev
 ---
 
 When giving a presentation to a group of developers, you might want to add blocks of code to your slides. It's helpful to maintain the syntax highlighting while you copy the code. `:TOhtml` offers a quick way to copy code snippets from Vim to Keynote, while syntax highlighting remains intact. 

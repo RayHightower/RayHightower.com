@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "Why I Use Vim"
+title: Why I Use Vim
 date: 2013-01-12 11:07
 comments: true
-tags: [Education, Vim]
+tags:
+- Education
+- Software_Dev
 ---
+
 <img src="/images/vim-osx.png" width="300" height="257" align="right" alt="Vim on OSX" title="Vim on OSX" />
 
 My primary code-writing tools are:
