@@ -5,6 +5,7 @@
 
 require 'yaml'
 require 'pathname'
+require 'date'
 
 # ---------------------------------------------------------------------------
 # Mapping: OLDTAG => NEWTAG
