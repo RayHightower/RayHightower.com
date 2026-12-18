@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "OpenROV Meets Chicago's Lake Michigan"
+title: OpenROV Meets Chicago's Lake Michigan
 date: 2014-08-22 19:27
 comments: true
-tags: [ IoT, OpenROV ]
----
+tags:
+- IoT
+- OpenROV
+- Node.js
 
+---
 {% include image.html img="/images/openrov_chicago_lake_michigan.jpg" caption="OpenROV meets Lake Michigan." %}
 
 [OpenROV](/blog/2014/06/16/citizen-science-with-openrov/) #1227 went for a spin in Lake Michigan this week. Success! Here are a few first-voyage observations:
