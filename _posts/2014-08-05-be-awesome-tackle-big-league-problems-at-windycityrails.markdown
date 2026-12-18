@@ -1,11 +1,16 @@
 ---
 layout: post
-title: "Be Awesome. Tackle Big League Problems at WindyCityRails"
+title: Be Awesome. Tackle Big League Problems at WindyCityRails
 date: 2014-08-05 16:21
 comments: true
-tags: [ Community, Education, Rails, Ruby ]
----
+tags:
+- Community
+- Education
+- Rails
+- Ruby
+- WindyCityRails
 
+---
 {% include image.html img="/images/big_league_problems_windycityrails.jpg" caption="Be awesome." %}
 
 Do you see yourself in any of these scenarios?

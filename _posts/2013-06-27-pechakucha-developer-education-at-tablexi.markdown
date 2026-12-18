@@ -7,8 +7,9 @@ tags:
 - BeagleBone
 - Education
 - Raspberry_Pi
----
+- WindyCityRails
 
+---
 [PechaKucha](http://pechakucha.org) is a concise presentation style developed in Japan. The PechaKucha format is 20x20: The presenter must share an idea in twenty slides, each displayed for exactly twenty seconds, advancing automatically. Total presentation time = six minutues, forty seconds.
 
 <!--more-->

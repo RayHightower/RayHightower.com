@@ -1,9 +1,15 @@
 ---
 layout: post
-title: "Youth Program Recap"
+title: Youth Program Recap
 date: 2013-10-30 17:22
 comments: true
-tags: [ Education, IoT, Rails, Ruby]
+tags:
+- Education
+- IoT
+- Rails
+- Ruby
+- WindyCityRails
+
 ---
 {% include image.html img="/images/arduino-youth-program.png" title="Arduino" caption="Arduino" %} 
 

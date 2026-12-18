@@ -7,8 +7,9 @@ tags:
 - ChicagoRuby
 - Community
 - Education
----
+- WindyCityRails
 
+---
 <img src="/images/user_group_bw.jpg" width="600" alt="user group meeting">
 
 The current team of [ChicagoRuby](http://chicagoruby.org) organizers assumed leadership in August 2007. Back then, typical monthly attendance was about five people and the group's [Meetup.com](http://meetup.com/chicagoruby) database contained 78 members. The previous organizer was swamped with work at his day job, so he handed the baton to a new crew.

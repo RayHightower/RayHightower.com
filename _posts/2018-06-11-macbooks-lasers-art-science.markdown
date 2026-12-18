@@ -5,7 +5,9 @@ date: 2018-06-11
 comments: true
 tags:
 - macOS
+- WindyCityRails
 published: true
+
 ---
 <img src="/images/macbook_engraving_symbol_meaning.jpg" width="700" align="center" alt="MacBook laser engraving - meaning of symbols" title="MacBook laser engraving - meaning of symbols" />
 

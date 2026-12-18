@@ -1,9 +1,13 @@
 ---
 layout: post
-title: "Unleash Your Awesomeness at WindyCityRails"
-date: 2015-06-02 15:09:06 -0500
+title: Unleash Your Awesomeness at WindyCityRails
+date: 2015-06-02 15:09:06.000000000 -05:00
 comments: true
-tags: [ Community, Education ]
+tags:
+- Community
+- Education
+- WindyCityRails
+
 ---
 <img style="margin-left:20px" src="/images/sphere_question.jpg" alt="Do you see yourself?" align="right">
 

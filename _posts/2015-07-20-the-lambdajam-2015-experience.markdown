@@ -5,6 +5,8 @@ date: 2015-07-20 09:41:04.000000000 -05:00
 comments: true
 tags:
 - Community
+- WindyCityRails
+
 ---
 <img style="margin-left:20px" src="/images/LambdaJam.png" alt="Lambda Jam 2015" align="right">
 

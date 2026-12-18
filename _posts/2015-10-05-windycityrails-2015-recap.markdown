@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "WindyCityRails 2015 Recap"
-date: 2015-10-05 14:03:11 -0500
+title: WindyCityRails 2015 Recap
+date: 2015-10-05 14:03:11.000000000 -05:00
 comments: true
-tags: [ Community ]
+tags:
+- Community
+- WindyCityRails
+
 ---
 What an adventure… WindyCityRails 2015 achieved record attendance. Feedback has been amazing. Thank you speakers, sponsors, and attendees for making everything happen so well!
 
