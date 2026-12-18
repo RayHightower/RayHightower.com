@@ -9,6 +9,7 @@
 
 require 'yaml'
 require 'pathname'
+require 'date'
 
 TAG = 'WindyCityRails'
 POSTS_DIR = Pathname.new('_posts')
@@ -47,7 +48,6 @@ end
 
 updated = 0
 skipped = 0
-not_found = []
 
 Dir.glob(POSTS_DIR.join('**/*.markdown')).each do |path|
   content = File.read(path)
@@ -79,7 +79,6 @@ Dir.glob(POSTS_DIR.join('**/*.markdown')).each do |path|
 
   # Rebuild front matter while preserving readability
   new_front_matter = data.to_yaml
-  # Remove the trailing "---\n" that to_yaml adds and the leading "---\n"
   new_front_matter = new_front_matter.sub(/\A---\n/, '').sub(/\n---\n\z/, '')
 
   new_content = "---\n#{new_front_matter}\n---#{body}"
@@ -92,4 +91,3 @@ end
 puts "\nDone."
 puts "Updated: #{updated}"
 puts "Already had tag: #{skipped}"
-puts "Targets not matched: #{not_found.size}" unless not_found.empty?
