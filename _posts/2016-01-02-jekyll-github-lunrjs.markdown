@@ -7,7 +7,6 @@ tags:
 - ChicagoRuby
 - Community
 - Education
-- Git
 - Software_Dev
 published: true
 ---

@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Geekfest and OpenROV"
+title: Geekfest and OpenROV
 date: 2014-10-21 09:44
 comments: true
-tags: [ Community, OpenROV ]
+tags:
+- Community
+- IoT
 ---
 
 <img src="/images/geekfest.png" alt="Geekfest: Tuesdays at Groupon." align="right">

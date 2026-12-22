@@ -5,9 +5,10 @@ date: 2014-03-25 18:20
 comments: true
 tags:
 - Education
-- Git
+- Software_Dev
 - macOS
 ---
+
 Earlier today I ran into a Git issue within a RubyMotion project. I added a directory to the project's `.gitignore` file, but Git seemed to ignore my ignore. Expressed more clearly, Git continued to track a directory that I explicitly told it to ignore.
 
 What?

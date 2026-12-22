@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Building iOS Apps With RubyMotion"
+title: Building iOS Apps With RubyMotion
 date: 2012-10-29 18:49
 comments: true
-tags: [iOS, Ruby, RubyMotion]
+tags:
+- Ruby
+- iOS
 ---
 
 Special thanks to the organizers of [MagicRuby](http://magic-ruby.com/) and [Aloha Ruby](http://aloharubyconf.com/) for inviting me to present RubyMotion at their respective conferences. [Confreaks](http://confreaks.com/videos/1245-aloharuby2012-building-ios-apps-with-rubymotion) recorded video at the Aloha Ruby event.

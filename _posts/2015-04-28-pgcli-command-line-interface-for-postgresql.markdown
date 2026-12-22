@@ -5,10 +5,10 @@ date: 2015-04-28 11:59:44.000000000 -05:00
 comments: true
 published: true
 tags:
-- macOS
-- Rails
 - Ruby
+- macOS
 ---
+
 Debugging is a fact of life when building apps with Rails or any other set of tools. All troubleshooting is easier when we can see what’s going on inside.
 
 [pgcli](http://pgcli.com/) is a command line tool that lets devs examine PostgreSQL databases from the command line. `pgcli` offers more powerful features than `psql` (the default terminal front-end for PostgreSQL) such as:

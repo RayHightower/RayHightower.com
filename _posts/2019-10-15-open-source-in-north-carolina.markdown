@@ -4,10 +4,11 @@ title: Open Source in North Carolina
 date: 2019-10-15
 comments: true
 tags:
-- GPU
+- HPC
 - Raspberry_Pi
 published: true
 ---
+
 <img src="/images/all_things_open_2019_north_carolina.jpg" alt="All Things Open 2019 - Raleigh, NC" title="All Things Open 2019 - Raleigh, NC">
 
 Over 5,000 tech enthusiasts attended the [All Things Open](http://allthingsopen.org) conference in Raleigh, NC this week. The topics were rich: AI, IoT, devops, UXD, developer tools, burn-out, technical leadership... what an eclectic collection to choose from!

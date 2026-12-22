@@ -1,9 +1,12 @@
 ---
 layout: post
-title:  Nantucket or WindyCityRails
-date:   2017-08-15
+title: Nantucket or WindyCityRails
+date: 2017-08-15
 comments: true
-tags: [ Community, Ruby, Rails, WindyCityRails ]
+tags:
+- Community
+- Ruby
+- WindyCityRails
 published: true
 ---
 

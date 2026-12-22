@@ -5,7 +5,7 @@ date: 2013-02-28 15:52
 comments: true
 tags:
 - Education
-- RubyMotion
+- Ruby
 - Software_Dev
 - iOS
 - macOS

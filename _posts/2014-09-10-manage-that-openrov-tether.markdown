@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Manage That OpenROV Tether, Or Else"
+title: Manage That OpenROV Tether, Or Else
 date: 2014-09-10 18:40
 comments: true
-tags: [ IoT, OpenROV ]
+tags:
+- IoT
 ---
 
 {% include image.html img="/images/openrov_tether_management_slip_ring.jpg" caption="Tether management, one way that works." %}

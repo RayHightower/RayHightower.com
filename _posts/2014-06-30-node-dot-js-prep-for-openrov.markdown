@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Node.js Prep for OpenROV"
+title: Node.js Prep for OpenROV
 date: 2014-06-30 14:06
 comments: true
-tags: [ IoT, Node.js, OpenROV ]
+tags:
+- IoT
+- Software_Dev
 ---
 
 {% include image.html img="/images/nodejs-white.png" %}

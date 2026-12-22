@@ -5,7 +5,6 @@ date: 2016-01-04 04:03:11.000000000 -05:00
 comments: true
 tags:
 - Education
-- Git
 - Software_Dev
 published: true
 ---

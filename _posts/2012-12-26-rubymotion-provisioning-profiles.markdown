@@ -1,11 +1,14 @@
 ---
 layout: post
-title: "RubyMotion Provisioning Profiles"
+title: RubyMotion Provisioning Profiles
 date: 2012-12-26 20:46
 comments: true
-tags: [iOS, RubyMotion]
+tags:
+- Ruby
+- iOS
 published: true
 ---
+
 Note: This article on provisioning profiles was first posted in the <a href="https://groups.google.com/forum/?fromgroups=#!topic/rubymotion/Nvo8dH_8rkI">RubyMotion Google Group</a> on May 10, 2012. It was also referenced on <a href="http://stackoverflow.com/questions/13539743/rubymotion-build-error-cant-find-a-provisioning-profile-named-mixios-tea">Stack Overflow</a>.
 
 Everything with RubyMotion worked great until I tried to run the sample apps on a physical device. And then I had to spend a few hours wrestling with provisioning profiles. Hopefully this post will save time for somebody else. 

@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "Building an OS X App With RubyMotion"
+title: Building an OS X App With RubyMotion
 date: 2013-11-01 00:15
 comments: true
-tags: [Ruby, RubyMotion]
+tags:
+- Ruby
+- iOS
 ---
+
 {% include image.html img="/images/time-machine-backup-disks.png" caption="Redundancy rocks." %} 
 
 [RubyMotion](/blog/2012/10/29/building-ios-apps-with-ruby-motion/)'s OS X support enabled me to solve a small problem yesterday.  Here's the story.

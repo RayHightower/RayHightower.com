@@ -8,8 +8,7 @@ tags:
 - Community
 - IoT
 - Linux
-- Node.js
-- OpenROV
+- Software_Dev
 ---
 
 {% include image.html img="/images/openrov_rth.jpg" caption="OpenROV fully assembled." %}

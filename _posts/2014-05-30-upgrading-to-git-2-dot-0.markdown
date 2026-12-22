@@ -1,9 +1,11 @@
 ---
 layout: post
-title: "Upgrading to Git 2.0"
+title: Upgrading to Git 2.0
 date: 2014-05-30 11:33
 comments: true
-tags: [ Education, Git ]
+tags:
+- Education
+- Software_Dev
 ---
 
 <img src="/images/git_200.png" width="200" height="84" align="right" style="margin-left:10px">

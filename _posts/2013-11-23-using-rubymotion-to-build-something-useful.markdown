@@ -5,7 +5,6 @@ date: 2013-11-23 14:11
 comments: true
 tags:
 - Ruby
-- RubyMotion
 - Software_Dev
 - iOS
 ---

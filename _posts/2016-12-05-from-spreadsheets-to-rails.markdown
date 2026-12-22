@@ -5,7 +5,6 @@ date: 2016-12-05
 comments: true
 tags:
 - Capitalism
-- Rails
 - Ruby
 published: true
 ---

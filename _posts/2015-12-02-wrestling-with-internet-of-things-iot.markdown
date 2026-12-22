@@ -7,7 +7,6 @@ tags:
 - Capitalism
 - ChicagoRuby
 - IoT
-- OpenROV
 - Parallella
 published: true
 ---

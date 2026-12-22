@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "Get Back to Making Things"
+title: Get Back to Making Things
 date: 2014-06-28 16:25
 comments: true
-tags: [ Education, IoT, OpenROV ]
+tags:
+- Education
+- IoT
 ---
+
 >You know what the trouble is? We used to make things in this country, build things. Now we just put our hand in the next guy’s pocket.
 ><br/>~Frank Sobatka
 

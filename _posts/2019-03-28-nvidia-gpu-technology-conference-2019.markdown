@@ -5,7 +5,7 @@ date: 2019-03-28
 comments: true
 tags:
 - Capitalism
-- GPU
+- HPC
 published: true
 ---
 

@@ -6,7 +6,6 @@ comments: true
 tags:
 - Education
 - Ruby
-- RubyMotion
 - iOS
 - macOS
 published: true

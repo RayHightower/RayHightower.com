@@ -5,10 +5,10 @@ date: 2014-09-23 18:23
 comments: true
 tags:
 - Community
-- OpenROV
-- Node.js
-
+- IoT
+- Software_Dev
 ---
+
 [RubyCaribe](http://rubycaribe.com) (pronounced ka-REEB) is a conference for intermediate and advanced software developers who use Ruby. The conference will be held January 27 - 31, 2015 in Barbados. January is a beautiful time to visit the Caribbean, especially if you’re coming from a colder part of the planet.
 
 {% include image.html img="/images/barbados_caribbean_map.png" caption="Barbados. You could be here in January." %}

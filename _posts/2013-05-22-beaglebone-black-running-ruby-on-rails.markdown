@@ -7,7 +7,6 @@ tags:
 - BeagleBone
 - Education
 - Linux
-- Rails
 - Ruby
 ---
 

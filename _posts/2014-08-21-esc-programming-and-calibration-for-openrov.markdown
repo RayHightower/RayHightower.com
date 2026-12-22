@@ -6,7 +6,6 @@ comments: true
 tags:
 - BeagleBone
 - IoT
-- OpenROV
 ---
 
 {% include image.html img="/images/openrov_esc.jpg" caption="Three ESCs, one for each motor. Each ESC has a switch and a power/signal connector." %}

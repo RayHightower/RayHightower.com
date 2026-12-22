@@ -5,10 +5,10 @@ date: 2015-01-20 17:23:30.000000000 -06:00
 comments: true
 tags:
 - Community
-- OpenROV
-- Node.js
-
+- IoT
+- Software_Dev
 ---
+
 {% include image.html img="/images/openrov_at_groupon.png" caption="OpenROV at Groupon. Photo by Michelle Waldorf." %}
 
 The [Chicago Node.js](http://www.meetup.com/Chicago-Nodejs/events/203711262/) user group invited me to present _Node.js Under Water_, an overview of the [OpenROV](http://openrov.com) underwater robot, this evening. Slides appear below.

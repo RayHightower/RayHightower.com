@@ -6,11 +6,10 @@ comments: true
 tags:
 - Community
 - Education
-- Rails
 - Ruby
 - WindyCityRails
-
 ---
+
 {% include image.html img="/images/big_league_problems_windycityrails.jpg" caption="Be awesome." %}
 
 Do you see yourself in any of these scenarios?

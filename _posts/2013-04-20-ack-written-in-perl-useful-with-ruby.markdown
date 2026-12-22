@@ -7,7 +7,6 @@ tags:
 - ChicagoRuby
 - Education
 - Linux
-- Rails
 - Ruby
 - Software_Dev
 - macOS

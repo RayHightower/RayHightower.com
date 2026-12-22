@@ -6,11 +6,10 @@ comments: true
 tags:
 - Education
 - IoT
-- Rails
 - Ruby
 - WindyCityRails
-
 ---
+
 {% include image.html img="/images/arduino-youth-program.png" title="Arduino" caption="Arduino" %} 
 
 Planet Earth is facing a shortage of people who make things. People like scientists, software developers, architects, and  engineers. People who use their brains and hands to make greatness happen.

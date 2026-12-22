@@ -6,7 +6,6 @@ comments: true
 tags:
 - BeagleBone
 - Linux
-- Rails
 - Ruby
 - macOS
 ---

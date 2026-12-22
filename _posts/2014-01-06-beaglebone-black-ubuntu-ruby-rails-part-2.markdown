@@ -6,9 +6,8 @@ comments: true
 tags:
 - BeagleBone
 - Linux
-- Node.js
-- Rails
 - Ruby
+- Software_Dev
 ---
 
 {% include image.html img="/images/ruby-rails-ubuntu-beaglebone-black.png" caption="Ruby. Rails. Ubuntu. BeagleBone Black." %}

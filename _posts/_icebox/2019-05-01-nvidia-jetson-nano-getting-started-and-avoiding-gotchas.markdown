@@ -1,9 +1,11 @@
 ---
 layout: post
-title:  Nvidia Jetson Nano - Getting Started &amp; Avoiding Gotchas
-date:   2019-05-01
+title: Nvidia Jetson Nano - Getting Started &amp; Avoiding Gotchas
+date: 2019-05-01
 comments: true
-tags: [ GPU, Parallelism ]
+tags:
+- HPC
+- Parallelism
 published: false
 ---
 

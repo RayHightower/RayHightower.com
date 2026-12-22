@@ -1,10 +1,13 @@
 ---
 layout: post
-title: "Upgrading Ruby With RVM"
+title: Upgrading Ruby With RVM
 date: 2013-05-16 13:36
 comments: true
-tags: [Education, Rails, Ruby]
+tags:
+- Education
+- Ruby
 ---
+
 [Ruby Version Manager (RVM)](http://rvm.io) is one of my favorite tools in the Ruby ecosystem.  Reason: RVM lets me experiment with Ruby and Rails at will. I don't know about you, but my best experiments are full of risk so they eventually blow things up. When that happens, I can always recover the broken areas without wasting time on a full system restore.
 
 Some devs choose to use another tool, [RBenv](https://github.com/sstephenson/rbenv), that serves a purpose similar to RVM. I began working with RVM before the other tools existed, and since it has always worked well for me, I have no reason to switch.
