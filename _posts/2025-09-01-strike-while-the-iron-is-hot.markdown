@@ -6,6 +6,7 @@ comments: true
 tags:
 - Capitalism
 - Investment
+- Leadership
 published: true
 ---
 

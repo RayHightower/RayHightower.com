@@ -5,6 +5,7 @@ date: 2025-02-25
 comments: true
 tags:
 - Capitalism
+- Community
 published: true
 ---
 

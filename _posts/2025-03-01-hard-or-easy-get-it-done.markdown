@@ -5,6 +5,7 @@ date: 2025-03-01
 comments: true
 tags:
 - Capitalism
+- Leadership
 published: true
 ---
 
