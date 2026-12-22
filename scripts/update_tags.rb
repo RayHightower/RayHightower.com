@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
 # update_tags.rb
-# Usage: ruby update_tags.rb
+# Usage: ruby scripts/update_tags.rb
 # Run from the root of the RayHightower.com repo.
 
 require 'yaml'
@@ -8,17 +8,15 @@ require 'pathname'
 require 'date'
 
 # ---------------------------------------------------------------------------
-# Mapping: OLDTAG => NEWTAG
+# Mapping: OLDTAG => NEWTAG or [NEWTAG1, NEWTAG2, ...]
 # ---------------------------------------------------------------------------
 REPLACEMENTS = {
-  'Lunr.js'          => 'Software_Dev',
-  'Jekyll'           => 'Software_Dev',
-  'UX'               => 'Software_Dev',
-  'Xcode'            => 'Software_Dev',
-  'Vim'              => 'Software_Dev',
-  'Objective-C'      => 'macOS',
-  'BeagleBone_Black' => 'BeagleBone',
-  'Business'         => 'Capitalism'
+  'Node.js'     => 'Software_Dev',
+  'OpenROV'     => 'IoT',
+  'Rails'       => 'Ruby',
+  'RubyMotion'  => ['Ruby', 'iOS'],
+  'Git'         => 'Software_Dev',
+  'GPU'         => 'HPC'
 }.freeze
 
 POSTS_DIR = Pathname.new('_posts')
@@ -48,12 +46,14 @@ def process_file(path)
   original_tags = tags.dup
   changed = false
 
-  REPLACEMENTS.each do |old_tag, new_tag|
-    if tags.include?(old_tag)
-      tags.delete(old_tag)
+  REPLACEMENTS.each do |old_tag, new_tags|
+    next unless tags.include?(old_tag)
+
+    tags.delete(old_tag)
+    Array(new_tags).each do |new_tag|
       tags << new_tag unless tags.include?(new_tag)
-      changed = true
     end
+    changed = true
   end
 
   return unless changed
@@ -81,7 +81,7 @@ unless POSTS_DIR.directory?
 end
 
 puts "Scanning #{POSTS_DIR}…"
-Dir.glob(POSTS_DIR.join('*.markdown')).each do |file|
+Dir.glob(POSTS_DIR.join('**/*.{markdown,md}')).each do |file|
   process_file(file)
 end
 
