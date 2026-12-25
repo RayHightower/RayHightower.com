@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Merry Christmas from AZMM
+title:  Merry Christmas & Happy New Year from AZMM
 date:   2026-12-24
 comments: true
 tags: [ Community, Faith, Real_Estate ]
