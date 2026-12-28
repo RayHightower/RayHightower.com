@@ -101,26 +101,47 @@ a:hover {
   color: #39FF14;
 }
 
+/* Dropdown – bridge the hover gap so the mouse can reach the menu */
+.nav-more {
+  position: relative;
+}
+
 .nav-more-menu {
   display: none;
   position: absolute;
   top: 100%;
   right: 0;
   min-width: 180px;
-  background: #111;
-  border: 1px solid #333;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  padding-top: 0.5rem;          /* invisible bridge */
+  background: transparent;
   z-index: 1001;
 }
 
-.nav-more:hover .nav-more-menu {
+.nav-more:hover .nav-more-menu,
+.nav-more:focus-within .nav-more-menu {
   display: block;
+}
+
+.nav-more-menu ul,
+.nav-more-menu a {
+  background: #111;
 }
 
 .nav-more-menu a {
   display: block;
   padding: 0.7rem 1.1rem;
   color: #fff;
+  border: 1px solid #333;
+  border-top: none;
+}
+
+.nav-more-menu a:first-child {
+  border-top: 1px solid #333;
+  border-radius: 4px 4px 0 0;
+}
+
+.nav-more-menu a:last-child {
+  border-radius: 0 0 4px 4px;
 }
 
 .nav-more-menu a:hover {
@@ -247,7 +268,6 @@ section + section {
   box-sizing: border-box;
 }
 
-/* Consistent dark heading bars */
 .project-logos > .container > h2,
 .home-book > .container > h2,
 .home-tags > .container > h2 {
@@ -291,12 +311,20 @@ section + section {
   height: auto;
 }
 
-.home-book-cover {
+.home-book-cover,
+.home-book-inner img {
   width: 180px;
   max-width: 100%;
   height: auto;
   border-radius: 6px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Match Traction cover height for the business-plan image */
+.home-book-inner img[src*="ROIClear_business_plan"] {
+  height: 270px;          /* adjust if needed to match Traction cover */
+  width: auto;
+  object-fit: contain;
 }
 
 .home-book-inner {
@@ -305,6 +333,18 @@ section + section {
   gap: 2rem;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+/* Books page images */
+.books-page img,
+.page-books img,
+article.books img {
+  max-width: 220px;
+  height: auto;
+  margin: 1rem auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
 /* ===== TAG CLOUD ===== */
@@ -338,6 +378,45 @@ section + section {
 .tag-size-lg { font-size: 0.95rem; padding: 0.32rem 0.75rem; }
 .tag-size-md { font-size: 0.88rem; }
 .tag-size-sm { font-size: 0.82rem; padding: 0.22rem 0.55rem; }
+
+/* ===== BLOG TILES (restored) ===== */
+.posts,
+.blog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.post-tile,
+.blog-card,
+article.post {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  transition: box-shadow 0.15s ease;
+}
+
+.post-tile:hover,
+.blog-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.post-tile h2,
+.blog-card h2,
+article.post h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.post-tile .date,
+.blog-card .date {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
 
 /* ===== FOOTER ===== */
 .site-footer {
