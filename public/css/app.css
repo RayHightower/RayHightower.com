@@ -389,19 +389,30 @@ article {
   text-decoration: none;
 }
 
-/* ===== BOOKS PAGE IMAGES ===== */
-.page-books img,
-.books img,
-article.books img,
-.page img[src*="FIRST"],
-.page img[src*="book"] {
-  max-width: 280px;
+/* ===== BOOKS PAGE – FEATURED COVER ===== */
+.featured-book-cover,
+.featured-book img {
+  max-width: 240px;
   width: 100%;
   height: auto;
-  margin: 1.5rem auto;
+  margin: 0 auto 1.5rem;
   display: block;
   border-radius: 4px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.featured-book {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.featured-book > a {
+  flex-shrink: 0;
+  width: 240px;
+  max-width: 100%;
 }
 
 /* ===== BLOG CARDS ===== */
@@ -547,6 +558,18 @@ article.books img,
   .site-logo { height: 56px; }
 }
 
+@media (max-width: 700px) {
+  .featured-book {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .featured-book-cover,
+  .featured-book img {
+    max-width: 200px;
+  }
+}
+
 @media (max-width: 600px) {
   .content,
   .post,
@@ -570,10 +593,5 @@ article.books img,
   .home-tags > .container > h2 {
     font-size: 1.4rem;
     padding: 0.55rem 1rem;
-  }
-  .page-books img,
-  .books img,
-  article.books img {
-    max-width: 220px;
   }
 }
