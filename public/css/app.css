@@ -1,3 +1,7 @@
+/* Modern sticky header + full-width hero + clean sections + hamburger + Speaking page + Search + Featured Video + Blog Cards */
+
+@import url('https://fonts.googleapis.com/css?family=Arvo:700');
+
 /* ===== BASE RESETS ===== */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -206,31 +210,54 @@ a:hover {
   justify-content: center;
 }
 
+/* Rectangular buttons */
 .btn {
   display: inline-block;
-  min-width: 220px;
-  padding: 0.95rem 2rem;
-  border-radius: 50px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: all 0.3s;
-  font-size: 1.05rem;
+  min-width: 160px;
+  padding: 0.75rem 1.6rem;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.98rem;
   text-align: center;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  border: 2px solid transparent;
 }
 
 .btn-secondary {
   background: transparent;
-  color: white;
-  border: 2px solid white;
+  color: #fff;
+  border-color: #fff;
 }
 
 .btn-secondary:hover {
-  background: white;
-  color: #0f766e;
+  background: #fff;
+  color: #111;
   text-decoration: none;
 }
 
-/* ===== CONTENT CONSTRAINTS (restored from master) ===== */
+.btn-investor-portal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a7a4c;
+  color: #ffffff !important;
+  height: 44px;
+  padding: 0 1.6rem;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-decoration: none !important;
+  border: none;
+  transition: background 0.15s ease;
+}
+
+.btn-investor-portal:hover {
+  background: #14603c;
+  text-decoration: none;
+}
+
+/* ===== CONTENT CONSTRAINTS (regular pages) ===== */
 .container {
   max-width: 1100px;
   margin: 0 auto;
@@ -248,7 +275,21 @@ article {
   flex: 1 0 auto;
 }
 
-/* ===== HOMEPAGE SECTION HEADING BARS ===== */
+/* ===== HOMEPAGE SECTIONS ===== */
+.project-logos,
+.home-book,
+.home-tags {
+  padding: 4rem 0 3rem;
+  position: relative;
+}
+
+.project-logos > .container,
+.home-book > .container,
+.home-tags > .container {
+  text-align: center;
+}
+
+/* Consistent-width black bars */
 .project-logos > .container > h2,
 .home-book > .container > h2,
 .home-tags > .container > h2 {
@@ -256,7 +297,7 @@ article {
   width: 100%;
   max-width: 640px;
   margin: 0 auto 1.25rem;
-  padding: 0.65rem 1.5rem;
+  padding: 0.7rem 1.5rem;
   background: #111;
   color: #fff;
   font-size: 1.65rem;
@@ -264,6 +305,7 @@ article {
   text-align: center;
   letter-spacing: 0.01em;
   border-radius: 4px;
+  box-sizing: border-box;
 }
 
 .section-intro,
@@ -276,16 +318,37 @@ article {
   color: #334155;
 }
 
-/* ===== IMAGE CONSTRAINTS ===== */
+/* Logos */
+.logos-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  justify-content: center;
+  align-items: flex-end;
+  margin-top: 1rem;
+}
+
 .project-logos .logo-item img {
-  max-height: 52px !important;
-  width: auto !important;
-  height: auto !important;
+  max-height: 56px;
+  width: auto;
+  height: auto;
+  display: block;
+}
+
+/* Book / image sections */
+.home-book-inner {
+  max-width: 860px;
+  margin: 1.5rem auto 0;
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  text-align: left;
+  justify-content: center;
 }
 
 .home-book-cover,
 .home-book-inner img {
-  width: 220px;
+  width: 200px;
   max-width: 100%;
   height: auto;
   border-radius: 4px;
@@ -293,33 +356,55 @@ article {
 }
 
 .home-book-inner img[src*="ROIClear_business_plan"] {
-  height: 270px;
+  height: 260px;
   width: auto;
   object-fit: contain;
 }
 
-.home-book-inner {
-  max-width: 860px;
-  margin: 0 auto;
+/* Tag cloud */
+.tag-cloud {
   display: flex;
-  align-items: center;
-  gap: 2.25rem;
-  text-align: left;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
 }
 
-/* Books page */
-.books-page img,
+.tag-cloud-item {
+  display: inline-block;
+  background: #5a5a5a;
+  color: #fff;
+  padding: 0.32rem 0.7rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: 1px solid #4a4a4a;
+  transition: background 0.15s ease;
+}
+
+.tag-cloud-item:hover {
+  background: #1a7a4c;
+  border-color: #14603c;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ===== BOOKS PAGE IMAGES ===== */
+.page-books img,
+.books img,
 article.books img,
-.page-books img {
-  max-width: 240px;
+.page img[src*="FIRST"],
+.page img[src*="book"] {
+  max-width: 280px;
+  width: 100%;
   height: auto;
-  margin: 1rem auto;
+  margin: 1.5rem auto;
   display: block;
   border-radius: 4px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
 }
 
-/* ===== BLOG CARDS (restored) ===== */
+/* ===== BLOG CARDS ===== */
 .blog-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -406,34 +491,6 @@ article.books img,
   font-size: 0.95rem;
 }
 
-/* ===== TAG CLOUD ===== */
-.tag-cloud {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  justify-content: center;
-  margin-top: 0.5rem;
-}
-
-.tag-cloud-item {
-  display: inline-block;
-  background: #5a5a5a;
-  color: #fff;
-  padding: 0.28rem 0.65rem;
-  border-radius: 3px;
-  font-size: 0.88rem;
-  text-decoration: none;
-  border: 1px solid #4a4a4a;
-  transition: background 0.15s ease;
-}
-
-.tag-cloud-item:hover {
-  background: #1a7a4c;
-  border-color: #14603c;
-  color: #fff;
-  text-decoration: none;
-}
-
 /* ===== FOOTER ===== */
 .site-footer {
   margin-top: auto;
@@ -497,7 +554,26 @@ article.books img,
   article {
     padding: 1.75rem 1rem;
   }
-  .home-book-inner { flex-direction: column; text-align: center; }
-  .home-book-cover { width: 180px; }
-  .project-logos .logo-item img { max-height: 42px !important; }
+  .home-book-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .home-book-cover,
+  .home-book-inner img {
+    width: 180px;
+  }
+  .project-logos .logo-item img {
+    max-height: 44px;
+  }
+  .project-logos > .container > h2,
+  .home-book > .container > h2,
+  .home-tags > .container > h2 {
+    font-size: 1.4rem;
+    padding: 0.55rem 1rem;
+  }
+  .page-books img,
+  .books img,
+  article.books img {
+    max-width: 220px;
+  }
 }
