@@ -230,9 +230,9 @@ a:hover {
   text-decoration: none;
 }
 
-/* ===== SECTIONS (unified rhythm) ===== */
+/* ===== SECTIONS ===== */
 section {
-  padding: 5rem 0;
+  padding: 4.5rem 0;
 }
 
 section + section {
@@ -242,7 +242,9 @@ section + section {
 .container {
   max-width: 720px;
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* Consistent dark heading bars */
@@ -273,7 +275,39 @@ section + section {
   color: #333;
 }
 
-/* ===== TAG CLOUD (crisp bricks) ===== */
+/* ===== IMAGE CONSTRAINTS ===== */
+.project-logos .logos-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.project-logos .logo-item img {
+  max-height: 72px;
+  width: auto;
+  height: auto;
+}
+
+.home-book-cover {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.home-book-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ===== TAG CLOUD ===== */
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
@@ -305,29 +339,25 @@ section + section {
 .tag-size-md { font-size: 0.88rem; }
 .tag-size-sm { font-size: 0.82rem; padding: 0.22rem 0.55rem; }
 
-/* ===== BOOK / IMAGE SECTIONS ===== */
-.home-book-inner {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.home-book-cover {
-  width: 180px;
-  border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-
 /* ===== FOOTER ===== */
 .site-footer {
   margin-top: auto;
   background: #000;
-  color: #fff;
+  color: #ffffff;
   text-align: center;
   padding: 2.5rem 1rem 2rem;
   flex-shrink: 0;
+}
+
+.site-footer,
+.site-footer a,
+.site-footer p {
+  color: #ffffff !important;
+}
+
+.site-footer a:hover {
+  color: #1a7a4c !important;
+  text-decoration: none;
 }
 
 .footer-socmed {
@@ -339,7 +369,7 @@ section + section {
 }
 
 .footer-socmed a {
-  color: #fff;
+  color: #ffffff;
 }
 
 .footer-socmed a:hover {
@@ -374,5 +404,8 @@ section + section {
   .home-tags > .container > h2 {
     font-size: 1.4rem;
     padding: 0.55rem 1rem;
+  }
+  .project-logos .logo-item img {
+    max-height: 56px;
   }
 }
