@@ -371,7 +371,7 @@ article {
   object-fit: contain;
 }
 
-/* Tag cloud */
+/* Tag cloud (homepage) */
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
@@ -396,6 +396,35 @@ article {
   background: #1a7a4c;
   border-color: #14603c;
   color: #fff;
+  text-decoration: none;
+}
+
+/* ===== POST TAGS (on individual blog posts) ===== */
+.post-tags,
+.tags {
+  margin: 0.75rem 0 1.25rem;
+  font-size: 0.95rem;
+}
+
+.post-tag,
+.tag {
+  display: inline-block;
+  background: #4a4a4a;
+  color: #ffffff;
+  padding: 0.2rem 0.55rem;
+  margin: 0 0.25rem 0.25rem 0;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  border: 1px solid #5a5a5a;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.post-tag:hover,
+.tag:hover {
+  background: #1a7a4c;
+  border-color: #14603c;
+  color: #ffffff;
   text-decoration: none;
 }
 
