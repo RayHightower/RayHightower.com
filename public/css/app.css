@@ -43,6 +43,18 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Focus states */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.tag-cloud-item:focus-visible,
+.post-tag:focus-visible,
+.tag:focus-visible,
+.btn-investor-portal:focus-visible {
+  outline: 2px solid #1a7a4c;
+  outline-offset: 2px;
+}
+
 /* ===== STICKY HEADER ===== */
 .site-header {
   position: sticky;
@@ -221,7 +233,7 @@ a:hover {
   font-size: 0.98rem;
   text-align: center;
   text-decoration: none;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
   border: 2px solid transparent;
 }
 
@@ -250,12 +262,13 @@ a:hover {
   font-size: 1.05rem;
   text-decoration: none !important;
   border: none;
-  transition: background 0.15s ease;
+  transition: background 0.15s ease, transform 0.15s ease;
 }
 
 .btn-investor-portal:hover {
   background: #14603c;
   text-decoration: none;
+  transform: translateY(-1px);
 }
 
 /* ===== CONTENT CONSTRAINTS (regular pages) ===== */
@@ -280,7 +293,7 @@ article {
 .project-logos,
 .home-book,
 .home-tags {
-  padding: 4rem 0 3rem;
+  padding: 3.25rem 0 2.5rem;
   position: relative;
 }
 
@@ -299,14 +312,14 @@ article {
   text-align: center;
 }
 
-/* Consistent-width black bars */
+/* Consistent-width black bars with subtle hover lift */
 .project-logos > .container > h2,
 .home-book > .container > h2,
 .home-tags > .container > h2 {
   display: block;
   width: 100%;
   max-width: 640px;
-  margin: 0 auto 1.25rem;
+  margin: 0 auto 1rem;
   padding: 0.7rem 1.5rem;
   background: #111;
   color: #fff;
@@ -316,13 +329,21 @@ article {
   letter-spacing: 0.01em;
   border-radius: 4px;
   box-sizing: border-box;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-logos > .container > h2:hover,
+.home-book > .container > h2:hover,
+.home-tags > .container > h2:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
 }
 
 .section-intro,
 .home-tags-intro {
   text-align: center;
   max-width: 640px;
-  margin: 0 auto 1.75rem;
+  margin: 0 auto 1.5rem;
   font-size: 1.05rem;
   line-height: 1.55;
   color: #334155;
@@ -345,10 +366,20 @@ article {
   display: block;
 }
 
+/* Consistent image treatment */
+.home-book-cover,
+.home-book-inner img,
+.featured-book-cover,
+.featured-book img,
+.blog-card-image img {
+  border-radius: 5px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+}
+
 /* Book / image sections */
 .home-book-inner {
   max-width: 860px;
-  margin: 1.5rem auto 0;
+  margin: 1.25rem auto 0;
   display: flex;
   align-items: center;
   gap: 2.25rem;
@@ -361,8 +392,6 @@ article {
   width: 200px;
   max-width: 100%;
   height: auto;
-  border-radius: 4px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
 }
 
 .home-book-inner img[src*="ROIClear_business_plan"] {
@@ -371,25 +400,25 @@ article {
   object-fit: contain;
 }
 
-/* Tag cloud (homepage) */
+/* Tag cloud (homepage) – refined */
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.4rem;
   justify-content: center;
   margin-top: 1rem;
 }
 
 .tag-cloud-item {
   display: inline-block;
-  background: #5a5a5a;
+  background: #666;
   color: #fff;
   padding: 0.32rem 0.7rem;
   border-radius: 3px;
   font-size: 0.9rem;
   text-decoration: none;
-  border: 1px solid #4a4a4a;
-  transition: background 0.15s ease;
+  border: 1px solid #555;
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .tag-cloud-item:hover {
@@ -436,8 +465,6 @@ article {
   height: auto;
   margin: 0 auto 1.5rem;
   display: block;
-  border-radius: 4px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
 }
 
 .featured-book {
@@ -547,8 +574,9 @@ article {
   background: #000;
   color: #ffffff;
   text-align: center;
-  padding: 2.5rem 1rem 2rem;
+  padding: 2.75rem 1rem 2.25rem;
   flex-shrink: 0;
+  letter-spacing: 0.025em;
 }
 
 .site-footer,
@@ -565,8 +593,8 @@ article {
 .footer-socmed {
   display: flex;
   justify-content: center;
-  gap: 1.25rem;
-  margin-bottom: 1rem;
+  gap: 1.5rem;
+  margin-bottom: 1.15rem;
   font-size: 1.4rem;
 }
 
