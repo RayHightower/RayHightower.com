@@ -19,11 +19,17 @@ comments: false
   {{ content }}
 </div>
 
-<div class="PageNavigation" style="font-size: 14px; display: block; width: auto; overflow: hidden;">
+<div class="page-navigation">
   {% if page.previous.url %}
-    <a class="prev" style="display: block; width: 50%; float: left; margin: 1em 0;" href="{{page.previous.url}}">&laquo; PREV &middot; {{page.previous.title}}</a>
+    <a class="prev" href="{{ page.previous.url }}">
+      <span class="nav-arrow">←</span>
+      <span class="nav-label">PREV · {{ page.previous.title }}</span>
+    </a>
   {% endif %}
   {% if page.next.url %}
-    <a class="next" style="display: block; width: 50%; float: left; margin: 1em 0; text-align:right" href="{{page.next.url}}">{{page.next.title}} &middot; NEXT &raquo;</a>
+    <a class="next" href="{{ page.next.url }}">
+      <span class="nav-label">{{ page.next.title }} · NEXT</span>
+      <span class="nav-arrow">→</span>
+    </a>
   {% endif %}
 </div>
