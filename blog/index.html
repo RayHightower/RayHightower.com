@@ -97,27 +97,23 @@ title: Blog
       {% if paginator.previous_page %}
         <a href="{{ paginator.previous_page_path }}" class="pagination-btn">
           <span class="nav-arrow">←</span>
-          <span class="nav-label">Previous</span>
+          <span class="nav-label">Newer</span>
         </a>
       {% else %}
         <span class="pagination-btn disabled">
           <span class="nav-arrow">←</span>
-          <span class="nav-label">Previous</span>
+          <span class="nav-label">Newer</span>
         </span>
       {% endif %}
 
-      <span class="pagination-info">
-        Page {{ paginator.page }} of {{ paginator.total_pages }}
-      </span>
-
       {% if paginator.next_page %}
         <a href="{{ paginator.next_page_path }}" class="pagination-btn">
-          <span class="nav-label">Next</span>
+          <span class="nav-label">Older</span>
           <span class="nav-arrow">→</span>
         </a>
       {% else %}
         <span class="pagination-btn disabled">
-          <span class="nav-label">Next</span>
+          <span class="nav-label">Older</span>
           <span class="nav-arrow">→</span>
         </span>
       {% endif %}
