@@ -51,7 +51,8 @@ button:focus-visible,
 .post-tag:focus-visible,
 .tag:focus-visible,
 .btn-investor-portal:focus-visible,
-.page-navigation a:focus-visible {
+.page-navigation a:focus-visible,
+.pagination-btn:focus-visible {
   outline: 2px solid #1a7a4c;
   outline-offset: 2px;
 }
@@ -458,6 +459,15 @@ article {
   text-decoration: none;
 }
 
+/* Card tags do not change on hover */
+.blog-card .post-tag:hover,
+.blog-card .tag:hover {
+  background: #4a4a4a;
+  border-color: #5a5a5a;
+  color: #ffffff;
+  cursor: default;
+}
+
 /* ===== BOOKS PAGE – FEATURED COVER ===== */
 .featured-book-cover,
 .featured-book img {
@@ -569,7 +579,7 @@ article {
   font-size: 0.95rem;
 }
 
-/* ===== PAGE NAVIGATION (PREV / NEXT) ===== */
+/* ===== PAGE NAVIGATION (PREV / NEXT on posts) ===== */
 .page-navigation {
   max-width: 780px;
   margin: 2.5rem auto 3rem;
@@ -622,6 +632,61 @@ article {
 
 .page-navigation .nav-label {
   line-height: 1.3;
+}
+
+/* ===== BLOG PAGINATION (PREV / NEXT on /blog/) ===== */
+.blog-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+
+.pagination-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: #0f766e;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.pagination-btn:hover {
+  color: #1a7a4c;
+  text-decoration: none;
+}
+
+.pagination-btn.disabled {
+  color: #94a3b8;
+  cursor: default;
+}
+
+.pagination-btn .nav-arrow {
+  font-size: 2.4rem;
+  line-height: 1;
+  font-weight: 700;
+  color: #1a7a4c;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.pagination-btn:hover .nav-arrow {
+  transform: scale(1.15);
+}
+
+.pagination-btn.disabled .nav-arrow {
+  color: #94a3b8;
+  transform: none;
+}
+
+.pagination-info {
+  font-size: 0.95rem;
+  color: #475569;
+  white-space: nowrap;
 }
 
 /* ===== FOOTER ===== */
@@ -715,6 +780,11 @@ article {
     flex-direction: row-reverse;
     text-align: left;
   }
+
+  .blog-pagination {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
 }
 
 @media (max-width: 600px) {
@@ -750,7 +820,8 @@ article {
     scroll-margin-top: 100px;
   }
 
-  .page-navigation .nav-arrow {
+  .page-navigation .nav-arrow,
+  .pagination-btn .nav-arrow {
     font-size: 2rem;
   }
 }

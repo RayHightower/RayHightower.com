@@ -73,6 +73,14 @@ title: Blog
             <a href="{{ post.url }}">{{ post.title }}</a>
           </h2>
 
+          {% if post.tags %}
+            <div class="post-tags">
+              {% for tag in post.tags %}
+                <span class="post-tag">{{ tag }}</span>
+              {% endfor %}
+            </div>
+          {% endif %}
+
           <div class="blog-card-excerpt">
             {{ post.excerpt | strip_html | truncatewords: 40 }}
           </div>
@@ -87,9 +95,15 @@ title: Blog
   {% if paginator.total_pages > 1 %}
     <nav class="blog-pagination">
       {% if paginator.previous_page %}
-        <a href="{{ paginator.previous_page_path }}" class="pagination-btn">← Previous</a>
+        <a href="{{ paginator.previous_page_path }}" class="pagination-btn">
+          <span class="nav-arrow">←</span>
+          <span class="nav-label">Previous</span>
+        </a>
       {% else %}
-        <span class="pagination-btn disabled">← Previous</span>
+        <span class="pagination-btn disabled">
+          <span class="nav-arrow">←</span>
+          <span class="nav-label">Previous</span>
+        </span>
       {% endif %}
 
       <span class="pagination-info">
@@ -97,9 +111,15 @@ title: Blog
       </span>
 
       {% if paginator.next_page %}
-        <a href="{{ paginator.next_page_path }}" class="pagination-btn">Next →</a>
+        <a href="{{ paginator.next_page_path }}" class="pagination-btn">
+          <span class="nav-label">Next</span>
+          <span class="nav-arrow">→</span>
+        </a>
       {% else %}
-        <span class="pagination-btn disabled">Next →</span>
+        <span class="pagination-btn disabled">
+          <span class="nav-label">Next</span>
+          <span class="nav-arrow">→</span>
+        </span>
       {% endif %}
     </nav>
   {% endif %}
