@@ -7,6 +7,8 @@ tags: [ Community ]
 published: true
 ---
 
+![Happy New Year from AZMM](/images/AZMM_New_Year_2027_800.jpg) 
+
 What a year! 
 
 Fellow AZMM-ers, please note that we will not be meeting this Friday, January 1, 2027. Let everyone celebrate the holiday and enjoy the long weekend.
